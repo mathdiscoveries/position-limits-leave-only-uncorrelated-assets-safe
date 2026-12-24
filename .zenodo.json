@@ -1,0 +1,97 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Under any position limit 1/(n-1) <= c < 1, only diagonal covariances rule out portfolio re-entry (Lean 4 formalization)",
+  "description": "For risk tolerance t > 0 let w(t) maximize t mu^T w - (1/2) w^T D C D w over all w with entries in [0, c] and sum 1. An asset re-enters if its weight is positive, then zero, then positive again as t increases. Let n >= 3, let C be a symmetric positive definite n x n matrix, and let 1/(n-1) <= c < 1. This package proves that no asset re-enters for any positive diagonal D and any mu with pairwise distinct entries if and only if C is diagonal, for rational and for real data. If C is not diagonal, some asset re-enters for every (D, mu) in a nonempty open set, with zero weight on a whole interval of t. If C is diagonal and D is positive, the set of assets held never grows with t > 0, for every real mu. Lean proves 7 of 7 compared statements, which cover the written theorem in full. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "portfolio selection",
+    "mean-variance optimization",
+    "position limits",
+    "parametric quadratic programming",
+    "critical line algorithm",
+    "q-fin.PM",
+    "math.OC",
+    "MSC 2020: 91G10",
+    "MSC 2020: 90C20",
+    "MSC 2020: 90C31"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/position-limits-leave-only-uncorrelated-assets-safe",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1137/24M1685171",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/s001860000073",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1023/A:1022699624785",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2112.03886",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1503.01002",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1104.3792",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.25704",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.37108",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.22982",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.3390/a6010169",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2975974",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10614-011-9296-5",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

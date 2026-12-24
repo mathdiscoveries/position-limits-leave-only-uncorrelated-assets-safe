@@ -1,0 +1,94 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "1b29b6b2f3b3d5c251fee529336867fc36a017ac982b6c77b78fd0425bb23d3d",
+    "lake-manifest.json": "6e3b4ceb57630c99acd111c7d631fbf17715dc7f824820f861d92cdcdbdeff0c",
+    "lakefile.toml": "4e31b8099c8901dd23608cd04849fb760f6a2a4ffe16fad0a2fe62a71a72e56a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "4296a7a55f15ebd77ad74c07430b976df1a6d4cd8611488c4f106ea3cace7c41",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.objective",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (x : ℚ) => ↑x).PosDef) (c : ℚ) (_ : 1 / (↑n - 1) ≤ c) (_ : c < 1), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (c : ℝ) (_ : 1 / (↑n - 1) ≤ c) (_ : c < 1), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone": "∃ (n : ℕ) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (_ : C.IsDiag) (c : ℝ) (D : Fin n → ℝ) (μ : Fin n → ℝ) (_ : ∀ (j : Fin n), 0 < D j) (s : ℝ) (t : ℝ) (_ : 0 < s) (_ : s ≤ t) (v : Fin n → ℝ) (w : Fin n → ℝ) (_ : PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ s v) (_ : PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (c : ℝ) (_ : 1 / (↑n - 1) ≤ c) (D : Fin n → ℝ) (μ : Fin n → ℝ) (_ : ∀ (j : Fin n), 0 < D j) (t : ℝ), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance": "True",
+      "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (_ : ¬C.IsDiag) (c : ℝ) (_ : 1 / (↑n - 1) ≤ c) (_ : c < 1), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal": "fe9042c066b6fab22b23df2118ccbfb85e0d8e2b2817778ca15a476b311d9cac",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real": "9e1b63c3e7debe4ec4f8c5a8a3167f34811f6203399d52ffc5be3ba0ac0ec0fc",
+      "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone": "f5e93c41271e0a1d7ea68ce09e6df543c1845f11ee948ebaf8ecb535dd6c69c4",
+      "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal": "9001d0f35d1aad158fb2d594b663fafe5934b80f68aa46bb1433abecf91cbca8",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance": "a611d3d4f95da9e73bebb30a44b7a3bc32c2a284d5f3311b199bf51550e2f9e5",
+      "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry": "b551a45cc2408a2880019514496e7d10b92ca297f9bb027c57e9fac1747c9891",
+      "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance": "7a7428d5414bce3d82c903919d21938de925a170d7643708b63e21ec65067e26"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "PositionLimitsDestroyReentryGuaranteesProve"
+}

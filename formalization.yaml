@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Under any position limit 1/(n-1) <= c < 1, only diagonal covariances rule out portfolio re-entry"
+  description: "For risk tolerance t > 0 let w(t) maximize t mu^T w - (1/2) w^T D C D w over all w with entries in [0, c] and sum 1. An asset re-enters if its weight is positive, then zero, then positive again as t increases. Let n >= 3, let C be a symmetric positive definite n x n matrix, and let 1/(n-1) <= c < 1. This package proves that no asset re-enters for any positive diagonal D and any mu with pairwise distinct entries if and only if C is diagonal, for rational and for real data. If C is not diagonal, some asset re-enters for every (D, mu) in a nonempty open set, with zero weight on a whole interval of t. If C is diagonal and D is positive, the set of assets held never grows with t > 0, for every real mu. Lean proves 7 of 7 compared statements, which cover the written theorem in full. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/position-limits-leave-only-uncorrelated-assets-safe"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["q-fin.PM", "math.OC"]
+  msc2020: ["91G10", "90C20", "90C31"]
+
+sources:
+- title: Under any position limit 1/(n-1) <= c < 1, only diagonal covariances rule out portfolio re-entry
+  authors:
+  - Tyler B. Hughes
+  id: https://mathdiscoveries.org/results/position-limits-leave-only-uncorrelated-assets-safe
+  type: original-proof
+  location: https://mathdiscoveries.org/results/position-limits-leave-only-uncorrelated-assets-safe
+  relationship: other
+  author_endorsement: participated
+  note: Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+- title: Monotonicity in Quadratically Regularized Linear Programs
+  authors:
+  - Alberto González-Sanz
+  - Marcel Nutz
+  - Andrés Riveros Valdevenito
+  id: https://doi.org/10.1137/24M1685171
+  type: paper
+  location: https://doi.org/10.1137/24M1685171
+  relationship: background
+  author_endorsement: n/a
+  note: Read the primary PDF at Theorem 3.2 and Lemma 3.3. The affine path argument implies nested diagonal supports, while persistence of every face would also constrain upper bounds.
+- title: The efficient frontier for bounded assets
+  authors:
+  - Michael J. Best
+  - Jaroslava Hlouskova
+  id: https://doi.org/10.1007/s001860000073
+  type: paper
+  location: https://doi.org/10.1007/s001860000073
+  relationship: background
+  author_endorsement: n/a
+  note: Publisher abstract. Budget with lower or upper bounds.
+- title: On the Parametric Linear Complementarity Problem
+  authors:
+  - R. A. Danao
+  id: https://doi.org/10.1023/A:1022699624785
+  type: paper
+  location: https://doi.org/10.1023/A:1022699624785
+  relationship: background
+  author_endorsement: n/a
+  note: Publisher abstract. Isotonicity for an orthant complementarity problem.
+- title: Some Strongly Polynomially Solvable Convex Quadratic Programs with Bounded Variables
+  authors:
+  - Jong-Shi Pang
+  - Shaoning Han
+  id: https://arxiv.org/abs/2112.03886
+  type: paper
+  location: https://arxiv.org/abs/2112.03886
+  relationship: background
+  author_endorsement: n/a
+  note: Abstract. Algorithms for special box programs.
+- title: Projection onto the capped simplex
+  authors:
+  - Weiran Wang
+  - Canyi Lu
+  id: https://arxiv.org/abs/1503.01002
+  type: paper
+  location: https://arxiv.org/abs/1503.01002
+  relationship: background
+  author_endorsement: n/a
+  note: Abstract. Euclidean projection onto the capped simplex.
+- title: A sufficient condition on monotonic increase of the number of nonzero entry in the optimizer of L1 norm penalized least-square problem
+  authors:
+  - Junbo Duan
+  - Charles Soussen
+  - David Brie
+  - Jérôme Idier
+  - Yu-Ping Wang
+  id: https://arxiv.org/abs/1104.3792
+  type: paper
+  location: https://arxiv.org/abs/1104.3792
+  relationship: background
+  author_endorsement: n/a
+  note: Abstract. Sufficient conditions for monotone LASSO support size.
+- title: 'The Critical Line Algorithm and the Constrained LASSO: One Curve, Two Literatures'
+  authors:
+  - Thomas Schmelzer
+  - Trevor Hastie
+  id: https://arxiv.org/abs/2609.25704
+  type: paper
+  location: https://arxiv.org/abs/2609.25704
+  relationship: background
+  author_endorsement: n/a
+  note: Abstract. Portfolio and constrained LASSO paths under matched data.
+- title: The Efficient Frontier from a LASSO Solver
+  authors:
+  - Thomas Schmelzer
+  id: https://arxiv.org/abs/2609.37108
+  type: paper
+  location: https://arxiv.org/abs/2609.37108
+  relationship: background
+  author_endorsement: n/a
+  note: Abstract. Numerical checks of the path correspondence.
+- title: 'cvxcla: an operator-based critical line algorithm for the exact mean-variance frontier'
+  authors:
+  - Thomas Schmelzer
+  id: https://arxiv.org/abs/2612.22982
+  type: paper
+  location: https://arxiv.org/abs/2612.22982
+  relationship: background
+  author_endorsement: n/a
+  note: Abstract. Critical-line computation for fixed data.
+- title: An Open-Source Implementation of the Critical-Line Algorithm for Portfolio Optimization
+  authors:
+  - David H. Bailey
+  - Marcos López de Prado
+  id: https://doi.org/10.3390/a6010169
+  type: paper
+  location: https://doi.org/10.3390/a6010169
+  relationship: background
+  author_endorsement: n/a
+  note: Introduction. Budget constraint and two-sided bounds.
+- title: Portfolio Selection
+  authors:
+  - Harry Markowitz
+  id: https://doi.org/10.2307/2975974
+  type: paper
+  location: https://doi.org/10.2307/2975974
+  relationship: background
+  author_endorsement: n/a
+  note: Efficient portfolio discussion. Mean and variance as criteria.
+- title: The Efficient Frontier for Weakly Correlated Assets
+  authors:
+  - Michael J. Best
+  - Xili Zhang
+  id: https://doi.org/10.1007/s10614-011-9296-5
+  type: paper
+  location: https://doi.org/10.1007/s10614-011-9296-5
+  relationship: background
+  author_endorsement: n/a
+  note: Publisher abstract. Permanent exits under weak correlations and no short sales.
+- title: Support monotonicity for quadratically regularized optimal transport
+  authors:
+  - Johannes Wiesel
+  - Xingyu Xu
+  id: https://arxiv.org/abs/2611.30214
+  type: paper
+  location: https://arxiv.org/abs/2611.30214
+  relationship: background
+  author_endorsement: n/a
+  note: Abstract. Interior support inclusions for transport.
+- title: A Formally Verified Library of Mathematical Finance in Lean 4
+  authors:
+  - Raphael Coelho
+  id: https://arxiv.org/abs/2606.01356
+  type: paper
+  location: https://arxiv.org/abs/2606.01356
+  relationship: background
+  author_endorsement: n/a
+  note: Abstract. A separate library of mathematical finance results.
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "PositionLimitsDestroyReentryGuaranteesProve"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "PositionLimitsDestroyReentryGuaranteesProve/Verify.lean"
+  sanity_file: "PositionLimitsDestroyReentryGuaranteesProve/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 7
+  exact_claims: 7
+  total_claims: 7
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations:
+  - title: "A Formally Verified Library of Mathematical Finance in Lean 4"
+    id: "https://arxiv.org/abs/2606.01356"
+    relationship: independent
+    note: "Lean 4 library by Raphael Coelho. For Markowitz portfolios it derives critical points from the Lagrangian. The abstract and the passages on portfolios that were read do not treat position limits or re-entry. No code is shared."
+  - title: "cvxlean-portfolio"
+    id: "https://github.com/tripp-smith/lean-convex-opt"
+    relationship: independent
+    note: "Lean 4 package that models one long-only mean-variance portfolio of four assets and solves it numerically. According to its description it does not treat re-entry. No code is shared."
+
+status:
+  scope: "The theorem for rational and for real data, supplements (a), (b) and (c), the two numerical instances, and existence and uniqueness of the optimal portfolio, each under the conditions listed under alignment."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of the compared statements."
+      prompting_notes: "The model wrote the statements and the proofs from the written proof in sources/."
+  spend_usd: "not tracked"
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. Challenge.lean contains specification placeholders for the Palomar Comparator. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "Assets are numbered from 0. The diagonal matrix D is given by the vector of its diagonal entries. The portfolio w(t) is described by the relation that it maximizes the objective, and a separate theorem shows that there is exactly one such portfolio. The definitions take real data, and the rational theorem reads its rational data as real numbers. Uniqueness of the portfolio does not need c < 1, and the diagonal supplement does not need n >= 3 or a condition on c."
+
+review:
+  status: unchecked
+  reviewers: []
+
+alignment:
+  namespace: "PositionLimitsDestroyReentryGuaranteesProve"
+  theorems:
+    - name: "existsUnique_isOptimal"
+      informal: "For n >= 3, a real positive definite C, 1/(n-1) <= c, positive real D and any real mu, there is exactly one optimal portfolio at each real t."
+    - name: "capped_safe_iff_diagonal"
+      informal: "For n >= 3, a rational symmetric positive definite C and a rational c with 1/(n-1) <= c < 1, no asset re-enters for any positive rational D and any rational mu with pairwise distinct entries if and only if C is diagonal."
+    - name: "capped_safe_iff_diagonal_real"
+      informal: "For n >= 3, a real symmetric positive definite C and a real c with 1/(n-1) <= c < 1, no asset re-enters for any positive real D and any real mu with pairwise distinct entries if and only if C is diagonal."
+    - name: "diagonal_support_antitone"
+      informal: "For any n and any real c, a real positive definite diagonal C, positive real D and any real mu, whose entries may coincide, if 0 < s <= t then every asset held in an optimal portfolio at t is held in every optimal portfolio at s."
+    - name: "nondiagonal_open_reentry"
+      informal: "For n >= 3, a real symmetric positive definite C that is not diagonal and a real c with 1/(n-1) <= c < 1, there are an asset i and a nonempty open set U of real pairs (D, mu), all with positive D, such that for every pair in U asset i re-enters, and its weight is zero for all t in an interval [a, b] with 0 < t1 < a < b < t3 and positive at t1 and t3."
+    - name: "negative_correlation_instance"
+      informal: "For n = 3, c = 3/4, C = [[1,0,0],[0,1,-1/2],[0,-1/2,1]], which is positive definite, D the identity and mu = (0, 5, -1), the optimal portfolios are (1/25, 17/25, 7/25) at t = 1/10, (0, 3/4, 1/4) at t = 1/8 and (1/80, 3/4, 19/80) at t = 3/20, so the first asset re-enters."
+    - name: "positive_correlation_instance"
+      informal: "For n = 3, c = 3/4, C = [[1,1/2,0],[1/2,1,0],[0,0,1]], which is positive definite, D = diag(3, 1, 3) and mu = (9/8, 3/4, 9/4), the optimal portfolios are (1/160, 3/4, 39/160) at t = 9/10, (0, 3/4, 1/4) at t = 1 and (1/155, 903/1240, 329/1240) at t = 11/10, so the first asset re-enters."

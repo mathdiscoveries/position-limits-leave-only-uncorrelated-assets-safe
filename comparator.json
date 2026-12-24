@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+    "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+    "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+    "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone",
+    "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+    "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance",
+    "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

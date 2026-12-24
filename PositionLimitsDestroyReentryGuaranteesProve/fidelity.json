@@ -1,0 +1,224 @@
+{
+  "schema_version": 2,
+  "discipline": "econ-finance",
+  "sources_sha256": "3e35c521dc5c1dc17fd3f9ff9ba15eaba5db1cac83b9f2f267deaec5a2cf9056",
+  "scope": {
+    "axiom_reports": 117,
+    "specification_definitions": 5,
+    "compared_theorems": 7,
+    "supporting": 93,
+    "note": "Verify.lean queries 117 distinct theorems. The 110 outside the seven compared results comprise 93 supporting library theorems and 17 sanity theorems. Challenge has five authored definitions on the domain surface. The receipt counts six comparator definition checks and 25 entries on the wider trusted definition surface. Definitions, projections and generated helpers do not each have a standalone #print axioms query."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": false,
+      "informal_statement": "For real t > 0 let w(t) = w(t; D, mu) be the unique maximizer of\nt mu^T w - (1/2) w^T D C D w over the polytope P_c.",
+      "lean_theorem": "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+      "lean_statement_sha256": "9001d0f35d1aad158fb2d594b663fafe5934b80f68aa46bb1433abecf91cbca8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The unique global maximizer exists for all real times and returns, including ties, with no upper bound on the cap. This covers the stated positive times.",
+      "nonvacuous_witness": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.existsUnique_isOptimal_nonvacuous"
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "For every n >= 3, every rational symmetric positive definite n x n matrix C, and every\nrational c with 1/(n-1) <= c < 1: (C, c) is safe if and only if C is a diagonal matrix. The equivalence is asserted for\neach c separately, including c = 1/(n-1) and every c < 1 however close to 1.",
+      "lean_theorem": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+      "lean_statement_sha256": "fe9042c066b6fab22b23df2118ccbfb85e0d8e2b2817778ca15a476b311d9cac",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Each fixed rational cap includes the lower endpoint and excludes 1. The safety side ranges over all positive rational scales and injective rational returns. Positive definiteness uses the real cast, portfolios and times are real, and diagonality is tested over the rationals.",
+      "nonvacuous_witness": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": false,
+      "informal_statement": "If C is diagonal, then for every D and every real vector mu (entries not\nnecessarily distinct) the set { i : w_i(t) > 0 } is non-increasing under inclusion as t > 0 increases.",
+      "lean_theorem": "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone",
+      "lean_statement_sha256": "f5e93c41271e0a1d7ea68ce09e6df543c1845f11ee948ebaf8ecb535dd6c69c4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "At 0 < s ≤ t, later positive support is contained in earlier positive support for arbitrary real returns. The implication uses two optima, both guaranteed by C1 throughout the stated range.",
+      "nonvacuous_witness": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.diagonal_support_antitone_nonvacuous"
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": false,
+      "informal_statement": "If C is not diagonal, there are an asset i and a nonempty open set U of\npairs (D, mu), with D ranging over real positive diagonal matrices and mu over R^n, such that for every (D, mu) in U\nasset i re-enters, and w_i vanishes on a nondegenerate interval of values t lying between two values of t at which\nw_i > 0.",
+      "lean_theorem": "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+      "lean_statement_sha256": "b551a45cc2408a2880019514496e7d10b92ca297f9bb027c57e9fac1747c9891",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "One asset and one nonempty open set precede the pairs. Each pair has positive scales, re-entry and zero weight on a strictly bracketed closed interval of positive length. C1 identifies all optimal witnesses with the unique path.",
+      "nonvacuous_witness": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.nondiagonal_open_reentry_nonvacuous"
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "The theorem and (a), (b) hold verbatim with 'rational' replaced by\n'real' for C, c, D and mu.",
+      "lean_theorem": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+      "lean_statement_sha256": "9e1b63c3e7debe4ec4f8c5a8a3167f34811f6203399d52ffc5be3ba0ac0ec0fc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The equivalence uses real C, c, D and μ with the original quantifier order. C3 and C4 supply the two supplements over the reals. The equivalence alone covers only the first part of this sentence.",
+      "nonvacuous_witness": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_real_nonvacuous"
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "is_main": false,
+      "informal_statement": "C = [[1,0,0],[0,1,-1/2],[0,-1/2,1]], D = identity, mu = (0, 5, -1): w(1/10) = (1/25, 17/25,\n7/25), w(1/8) = (0, 3/4, 1/4), w(3/20) = (1/80, 3/4, 19/80). Asset 1, which is uncorrelated with the other two,\nre-enters.",
+      "lean_theorem": "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance",
+      "lean_statement_sha256": "a611d3d4f95da9e73bebb30a44b7a3bc32c2a284d5f3311b199bf51550e2f9e5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "At n = 3 and c = 3/4 the matrix, identity scale, returns and three optimizer vectors agree. Row 0 has zero cross covariances. The first weights are 1/25, 0 and 1/80. The theorem also proves positive definiteness and re-entry."
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "is_main": false,
+      "informal_statement": "C = [[1,1/2,0],[1/2,1,0],[0,0,1]], D = diag(3,1,3), mu = (9/8, 3/4, 9/4): w(9/10) = (1/160,\n3/4, 39/160), w(1) = (0, 3/4, 1/4), w(11/10) = (1/155, 903/1240, 329/1240). Asset 1 re-enters.",
+      "lean_theorem": "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance",
+      "lean_statement_sha256": "7a7428d5414bce3d82c903919d21938de925a170d7643708b63e21ec65067e26",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "At n = 3 and c = 3/4 the matrix, scaling (3,1,3), returns and all nine weights agree. The first weights are 1/160, 0 and 1/155. The theorem also proves positive definiteness and re-entry."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+      "kind": "division_operator",
+      "justification": "The cap bound divides 1 in ℚ by n − 1. Since n ≥ 3, this denominator is at least 2 and the lower endpoint is included."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+      "kind": "nat_truncating_sub",
+      "justification": "The typed statement casts n to ℚ before subtracting 1. The subtraction is in the field and n ≥ 3 rules out underflow."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+      "kind": "division_operator",
+      "justification": "The cap bound divides 1 in ℝ by n − 1. Since n ≥ 3, this denominator is at least 2 and the lower endpoint is included."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+      "kind": "nat_truncating_sub",
+      "justification": "The typed statement casts n to ℝ before subtracting 1. The subtraction is in the field and n ≥ 3 rules out underflow."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+      "kind": "division_operator",
+      "justification": "The cap bound divides 1 in ℝ by n − 1. Since n ≥ 3, this denominator is at least 2 and the lower endpoint is included."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+      "kind": "nat_truncating_sub",
+      "justification": "The typed statement casts n to ℝ before subtracting 1. The subtraction is in the field and n ≥ 3 rules out underflow."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance",
+      "kind": "division_operator",
+      "justification": "The matrix, cap, data, times and weights are real. All literal divisors (2, 4, 10, 25, 8, 20 and 80) are positive, so the displayed fractions are exact."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+      "kind": "division_operator",
+      "justification": "The cap bound divides 1 in ℝ by n − 1. Since n ≥ 3, this denominator is at least 2 and the lower endpoint is included."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+      "kind": "nat_truncating_sub",
+      "justification": "The typed statement casts n to ℝ before subtracting 1. The subtraction is in the field and n ≥ 3 rules out underflow."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.objective",
+      "kind": "division_operator",
+      "justification": "The coefficient 1/2 is real division with positive denominator 2. It multiplies the entire quadratic form."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.objective",
+      "kind": "nat_truncating_sub",
+      "justification": "Both the return and risk terms are real. Their difference is ordinary signed subtraction."
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance",
+      "kind": "division_operator",
+      "justification": "The matrix, cap, data, times and weights are real. All literal divisors (2, 4, 8, 10, 160, 155 and 1240) are positive, so the displayed fractions are exact."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal",
+      "discipline": "econ-finance",
+      "canonical_reference": "Stephen Boyd and Lieven Vandenberghe, Convex Optimization, Cambridge University Press, 2004, §4.1, on optimal points. The Setting defines w(t) by maximizing over P_c.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The predicate requires feasibility and compares with every feasible real vector in the maximizing direction. Uniqueness is proved separately."
+    },
+    {
+      "decl": "PositionLimitsDestroyReentryGuaranteesProve.objective",
+      "discipline": "econ-finance",
+      "canonical_reference": "Harry Markowitz, “Portfolio Selection,” The Journal of Finance 7(1), 1952, pp. 77–91. The Setting specifies the scalar objective for w(t).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The expected return is multiplied by t and the full variance is subtracted with coefficient 1/2. For t > 0 this is the usual mean–variance tradeoff after positive rescaling."
+    },
+    {
+      "decl": "PositionLimitsDestroyReentryGuaranteesProve.scaledCov",
+      "discipline": "econ-finance",
+      "canonical_reference": "T. W. Anderson, An Introduction to Multivariate Statistical Analysis, 3rd ed., Wiley, 2003, Chapter 2, on linear transformations. The proof introduces Q = DCD in its opening notation.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The covariance transformation D C Dᵀ equals D C D for diagonal D. Both factors occur entrywise. No unit-diagonal assumption is imposed on C."
+    },
+    {
+      "decl": "PositionLimitsDestroyReentryGuaranteesProve.Feasible",
+      "discipline": "econ-finance",
+      "canonical_reference": "Weiran Wang and Canyi Lu, “Projection onto the capped simplex,” arXiv:1503.01002, §1. The Setting defines P_c with unit total and common bound c.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Dividing weights by c gives the unit-cap simplex of mass 1/c for the positive caps in the theorem. Lean uses the original weights and includes both boundary values."
+    },
+    {
+      "decl": "PositionLimitsDestroyReentryGuaranteesProve.ReEnters",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the Setting, “Re-entry,” immediately before “Safety.”",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The same asset and data are used at three strictly ordered positive real times. Exact zero separates two strictly positive holdings. No persistence interval is required by the definition."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0
+}

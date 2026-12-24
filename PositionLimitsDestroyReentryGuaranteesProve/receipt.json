@@ -1,0 +1,1589 @@
+{
+  "status": "PASS",
+  "verify_file": "PositionLimitsDestroyReentryGuaranteesProve/Verify.lean",
+  "declarations_verified": 117,
+  "axioms_stdout_sha256": "e68fee6b82ba09d32b27f74068d935686e576df2a1994a304eeede315a6da294",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 80,
+      "kind": "division_operator",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+      "snippet": "(hC : (C.map (fun x : ℚ => (x : ℝ))).PosDef) (c : ℚ) (hc₁ : 1 / ((n : ℚ) - 1) ≤ c)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 80,
+      "kind": "nat_truncating_sub",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+      "snippet": "(hC : (C.map (fun x : ℚ => (x : ℝ))).PosDef) (c : ℚ) (hc₁ : 1 / ((n : ℚ) - 1) ≤ c)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 92,
+      "kind": "division_operator",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+      "snippet": "(hC : C.PosDef) (c : ℝ) (hc₁ : 1 / ((n : ℝ) - 1) ≤ c) (hc₂ : c < 1) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 92,
+      "kind": "nat_truncating_sub",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+      "snippet": "(hC : C.PosDef) (c : ℝ) (hc₁ : 1 / ((n : ℝ) - 1) ≤ c) (hc₂ : c < 1) :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 69,
+      "kind": "division_operator",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+      "snippet": "(c : ℝ) (hc : 1 / ((n : ℝ) - 1) ≤ c) (D μ : Fin n → ℝ) (hD : ∀ j, 0 < D j) (t : ℝ) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 69,
+      "kind": "nat_truncating_sub",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+      "snippet": "(c : ℝ) (hc : 1 / ((n : ℝ) - 1) ≤ c) (D μ : Fin n → ℝ) (hD : ∀ j, 0 < D j) (t : ℝ) :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 129,
+      "kind": "division_operator",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance",
+      "snippet": "(!![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] : Matrix (Fin 3) (Fin 3) ℝ).PosDef ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "division_operator",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+      "snippet": "(hC : C.PosDef) (hdiag : ¬ C.IsDiag) (c : ℝ) (hc₁ : 1 / ((n : ℝ) - 1) ≤ c) (hc₂ : c < 1) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "nat_truncating_sub",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+      "snippet": "(hC : C.PosDef) (hdiag : ¬ C.IsDiag) (c : ℝ) (hc₁ : 1 / ((n : ℝ) - 1) ≤ c) (hc₂ : c < 1) :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 48,
+      "kind": "division_operator",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.objective",
+      "snippet": "t * (μ ⬝ᵥ w) - (1 / 2) * (w ⬝ᵥ scaledCov C D *ᵥ w)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 48,
+      "kind": "nat_truncating_sub",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.objective",
+      "snippet": "t * (μ ⬝ᵥ w) - (1 / 2) * (w ⬝ᵥ scaledCov C D *ᵥ w)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 143,
+      "kind": "division_operator",
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance",
+      "snippet": "(!![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1] : Matrix (Fin 3) (Fin 3) ℝ).PosDef ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 7,
+    "exact_lean_claims": 7,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 7,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (C : Matrix (Fin n) (Fin n) Real),       C.PosDef →         ∀ (c : Real),           Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →             ∀ (D μ : Fin n → Real),               (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →                 ∀ (t : Real), ExistsUnique fun w => PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat),       (C.map fun x => x.cast).PosDef →         ∀ (c : Rat),           Rat.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →             Rat.instLT.lt c 1 →               Iff                 (∀ (D μ : Fin n → Rat),                   (∀ (j : Fin n), Rat.instLT.lt 0 (D j)) →                     Function.Injective μ →                       ∀ (i : Fin n),                         Not                           (PositionLimitsDestroyReentryGuaranteesProve.ReEnters (C.map fun x => x.cast) c.cast                             (fun j => (D j).cast) (fun j => (μ j).cast) i))                 C.IsDiag",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (C : Matrix (Fin n) (Fin n) Real),       C.PosDef →         ∀ (c : Real),           Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →             Real.instLT.lt c 1 →               Iff                 (∀ (D μ : Fin n → Real),                   (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →                     Function.Injective μ →                       ∀ (i : Fin n), Not (PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c D μ i))                 C.IsDiag",
+      "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone": "∀ (n : Nat) (C : Matrix (Fin n) (Fin n) Real),   C.PosDef →     C.IsDiag →       ∀ (c : Real) (D μ : Fin n → Real),         (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →           ∀ (s t : Real),             Real.instLT.lt 0 s →               Real.instLE.le s t →                 ∀ (v w : Fin n → Real),                   PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ s v →                     PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w →                       Set.instLE.le (Set.ofPred fun i => Real.instLT.lt 0 (w i))                         (Set.ofPred fun i => Real.instLT.lt 0 (v i))",
+      "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (C : Matrix (Fin n) (Fin n) Real),       C.PosDef →         Not C.IsDiag →           ∀ (c : Real),             Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →               Real.instLT.lt c 1 →                 Exists fun i =>                   Exists fun U =>                     And (IsOpen U)                       (And U.Nonempty                         (∀ (p : Prod (Fin n → Real) (Fin n → Real)),                           Set.instMembership.mem U p →                             And (∀ (j : Fin n), Real.instLT.lt 0 (p.fst j))                               (And (PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c p.fst p.snd i)                                 (Exists fun t₁ =>                                   Exists fun a =>                                     Exists fun b =>                                       Exists fun t₃ =>                                         And (Real.instLT.lt 0 t₁)                                           (And (Real.instLT.lt t₁ a)                                             (And (Real.instLT.lt a b)                                               (And (Real.instLT.lt b t₃)                                                 (And                                                   (Exists fun w =>                                                     And                                                       (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.fst                                                         p.snd t₁ w)                                                       (Real.instLT.lt 0 (w i)))                                                   (And                                                     (∀ (t : Real),                                                       Set.instMembership.mem (Set.Icc a b) t →                                                         Exists fun w =>                                                           And                                                             (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c                                                               p.fst p.snd t w)                                                             (Eq (w i) 0))                                                     (Exists fun w =>                                                       And                                                         (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.fst                                                           p.snd t₃ w)                                                         (Real.instLT.lt 0 (w i))))))))))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance": "And   (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))         (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))           (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))             Matrix.vecEmpty)))).PosDef   (And     (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal       (EquivLike.toFunLike.coe Matrix.of         (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))           (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))             (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))               Matrix.vecEmpty))))       (3 / 4) (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))       (Matrix.vecCons 0 (Matrix.vecCons 5 (Matrix.vecCons (-1) Matrix.vecEmpty))) (1 / 10)       (Matrix.vecCons (1 / 25) (Matrix.vecCons (17 / 25) (Matrix.vecCons (7 / 25) Matrix.vecEmpty))))     (And       (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal         (EquivLike.toFunLike.coe Matrix.of           (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))             (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))               (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))                 Matrix.vecEmpty))))         (3 / 4) (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))         (Matrix.vecCons 0 (Matrix.vecCons 5 (Matrix.vecCons (-1) Matrix.vecEmpty))) (1 / 8)         (Matrix.vecCons 0 (Matrix.vecCons (3 / 4) (Matrix.vecCons (1 / 4) Matrix.vecEmpty))))       (And         (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal           (EquivLike.toFunLike.coe Matrix.of             (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))               (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))                 (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))                   Matrix.vecEmpty))))           (3 / 4) (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))           (Matrix.vecCons 0 (Matrix.vecCons 5 (Matrix.vecCons (-1) Matrix.vecEmpty))) (3 / 20)           (Matrix.vecCons (1 / 80) (Matrix.vecCons (3 / 4) (Matrix.vecCons (19 / 80) Matrix.vecEmpty))))         (PositionLimitsDestroyReentryGuaranteesProve.ReEnters           (EquivLike.toFunLike.coe Matrix.of             (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))               (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))                 (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))                   Matrix.vecEmpty))))           (3 / 4) (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))           (Matrix.vecCons 0 (Matrix.vecCons 5 (Matrix.vecCons (-1) Matrix.vecEmpty))) 0))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance": "And   (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons (1 / 2) (Matrix.vecCons 0 Matrix.vecEmpty)))         (Matrix.vecCons (Matrix.vecCons (1 / 2) (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))           (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty)))             Matrix.vecEmpty)))).PosDef   (And     (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal       (EquivLike.toFunLike.coe Matrix.of         (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons (1 / 2) (Matrix.vecCons 0 Matrix.vecEmpty)))           (Matrix.vecCons (Matrix.vecCons (1 / 2) (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))             (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))) Matrix.vecEmpty))))       (3 / 4) (Matrix.vecCons 3 (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)))       (Matrix.vecCons (9 / 8) (Matrix.vecCons (3 / 4) (Matrix.vecCons (9 / 4) Matrix.vecEmpty))) (9 / 10)       (Matrix.vecCons (1 / 160) (Matrix.vecCons (3 / 4) (Matrix.vecCons (39 / 160) Matrix.vecEmpty))))     (And       (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal         (EquivLike.toFunLike.coe Matrix.of           (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons (1 / 2) (Matrix.vecCons 0 Matrix.vecEmpty)))             (Matrix.vecCons (Matrix.vecCons (1 / 2) (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))               (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty)))                 Matrix.vecEmpty))))         (3 / 4) (Matrix.vecCons 3 (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)))         (Matrix.vecCons (9 / 8) (Matrix.vecCons (3 / 4) (Matrix.vecCons (9 / 4) Matrix.vecEmpty))) 1         (Matrix.vecCons 0 (Matrix.vecCons (3 / 4) (Matrix.vecCons (1 / 4) Matrix.vecEmpty))))       (And         (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal           (EquivLike.toFunLike.coe Matrix.of             (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons (1 / 2) (Matrix.vecCons 0 Matrix.vecEmpty)))               (Matrix.vecCons (Matrix.vecCons (1 / 2) (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))                 (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty)))                   Matrix.vecEmpty))))           (3 / 4) (Matrix.vecCons 3 (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)))           (Matrix.vecCons (9 / 8) (Matrix.vecCons (3 / 4) (Matrix.vecCons (9 / 4) Matrix.vecEmpty))) (11 / 10)           (Matrix.vecCons (1 / 155) (Matrix.vecCons (903 / 1240) (Matrix.vecCons (329 / 1240) Matrix.vecEmpty))))         (PositionLimitsDestroyReentryGuaranteesProve.ReEnters           (EquivLike.toFunLike.coe Matrix.of             (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons (1 / 2) (Matrix.vecCons 0 Matrix.vecEmpty)))               (Matrix.vecCons (Matrix.vecCons (1 / 2) (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))                 (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty)))                   Matrix.vecEmpty))))           (3 / 4) (Matrix.vecCons 3 (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)))           (Matrix.vecCons (9 / 8) (Matrix.vecCons (3 / 4) (Matrix.vecCons (9 / 4) Matrix.vecEmpty))) 0))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.scaledCov_apply": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Real) (D : Fin n → Real) (i j : Fin n),   Eq (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D i j) (instHMul.hMul (instHMul.hMul (D i) (C i j)) (D j))",
+      "PositionLimitsDestroyReentryGuaranteesProve.scaledCov_isSymm": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   C.IsSymm → ∀ (D : Fin n → Real), (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).IsSymm",
+      "PositionLimitsDestroyReentryGuaranteesProve.isSymm_of_posDef": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real}, C.PosDef → C.IsSymm",
+      "PositionLimitsDestroyReentryGuaranteesProve.scaledCov_posDef": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {D : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) → (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).PosDef",
+      "PositionLimitsDestroyReentryGuaranteesProve.objective_add": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   C.IsSymm →     ∀ (D μ : Fin n → Real) (t : Real) (w u : Fin n → Real),       Eq (PositionLimitsDestroyReentryGuaranteesProve.objective C D μ t (instHAdd.hAdd w u))         (instHSub.hSub           (instHAdd.hAdd (PositionLimitsDestroyReentryGuaranteesProve.objective C D μ t w)             (dotProduct (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w) u))           (instHMul.hMul (1 / 2) (dotProduct u ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec u))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.dotProduct_sub_nonpos_of_multiplier": "∀ {n : Nat} {c : Real} {w g v : Fin n → Real},   PositionLimitsDestroyReentryGuaranteesProve.Feasible c w →     PositionLimitsDestroyReentryGuaranteesProve.Feasible c v →       ∀ (ν : Real),         (∀ (j : Fin n), Real.instLT.lt 0 (w j) → Real.instLE.le ν (g j)) →           (∀ (j : Fin n), Real.instLT.lt (w j) c → Real.instLE.le (g j) ν) →             Real.instLE.le (dotProduct g (instHSub.hSub v w)) 0",
+      "PositionLimitsDestroyReentryGuaranteesProve.Feasible.exists_pos": "∀ {n : Nat} {c : Real} {w : Fin n → Real},   PositionLimitsDestroyReentryGuaranteesProve.Feasible c w → Exists fun p => Real.instLT.lt 0 (w p)",
+      "PositionLimitsDestroyReentryGuaranteesProve.exists_multiplier_of_exchange": "∀ {n : Nat} {c : Real} {w g : Fin n → Real},   PositionLimitsDestroyReentryGuaranteesProve.Feasible c w →     (∀ (p r : Fin n), Real.instLT.lt 0 (w p) → Real.instLT.lt (w r) c → Real.instLE.le (g r) (g p)) →       Exists fun ν =>         And (∀ (j : Fin n), Real.instLT.lt 0 (w j) → Real.instLE.le ν (g j))           (∀ (j : Fin n), Real.instLT.lt (w j) c → Real.instLE.le (g j) ν)",
+      "PositionLimitsDestroyReentryGuaranteesProve.isOptimal_of_multiplier": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c t : Real} {D μ w : Fin n → Real},   C.IsSymm →     (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).PosSemidef →       PositionLimitsDestroyReentryGuaranteesProve.Feasible c w →         ∀ (ν : Real),           (∀ (j : Fin n),               Real.instLT.lt 0 (w j) →                 Real.instLE.le ν (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w j)) →             (∀ (j : Fin n),                 Real.instLT.lt (w j) c →                   Real.instLE.le (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w j) ν) →               PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w",
+      "PositionLimitsDestroyReentryGuaranteesProve.isOptimal_of_exchange": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c t : Real} {D μ w : Fin n → Real},   C.IsSymm →     (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).PosSemidef →       PositionLimitsDestroyReentryGuaranteesProve.Feasible c w →         (∀ (p r : Fin n),             Real.instLT.lt 0 (w p) →               Real.instLT.lt (w r) c →                 Real.instLE.le (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r)                   (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w p)) →           PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w",
+      "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal.exchange": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c t : Real} {D μ w : Fin n → Real},   C.IsSymm →     PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w →       ∀ {p r : Fin n},         Real.instLT.lt 0 (w p) →           Real.instLT.lt (w r) c →             Real.instLE.le (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r)               (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w p)",
+      "PositionLimitsDestroyReentryGuaranteesProve.isOptimal_iff_exchange": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c t : Real} {D μ w : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       Iff (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w)         (And (PositionLimitsDestroyReentryGuaranteesProve.Feasible c w)           (∀ (p r : Fin n),             Real.instLT.lt 0 (w p) →               Real.instLT.lt (w r) c →                 Real.instLE.le (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r)                   (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w p)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.isOptimal_one_of_returns": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c : Real} {D μ w : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       PositionLimitsDestroyReentryGuaranteesProve.Feasible c w →         (∀ (j : Fin n),             Real.instLT.lt 0 (w j) →               Real.instLE.le ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec w j) (μ j)) →           (∀ (j : Fin n),               Real.instLT.lt (w j) c →                 Real.instLE.le (μ j) ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec w j)) →             PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ 1 w",
+      "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal.unique": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c t : Real} {D μ v w : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t v →         PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w → Eq v w",
+      "PositionLimitsDestroyReentryGuaranteesProve.isCompact_feasible": "∀ (n : Nat) (c : Real), IsCompact (Set.ofPred fun w => PositionLimitsDestroyReentryGuaranteesProve.Feasible c w)",
+      "PositionLimitsDestroyReentryGuaranteesProve.objective_eq_sum": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Real) (D μ : Fin n → Real) (t : Real) (w : Fin n → Real),   Eq (PositionLimitsDestroyReentryGuaranteesProve.objective C D μ t w)     (instHSub.hSub (instHMul.hMul t (Finset.univ.sum fun j => instHMul.hMul (μ j) (w j)))       (instHMul.hMul (1 / 2)         (Finset.univ.sum fun j =>           instHMul.hMul (w j)             (Finset.univ.sum fun l => instHMul.hMul (instHMul.hMul (instHMul.hMul (D j) (C j l)) (D l)) (w l)))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.feasible_equal": "∀ {n : Nat} {c : Real},   instLTNat.lt 0 n →     Real.instLE.le (instHDiv.hDiv 1 n.cast) c →       PositionLimitsDestroyReentryGuaranteesProve.Feasible c fun x => instHDiv.hDiv 1 n.cast",
+      "PositionLimitsDestroyReentryGuaranteesProve.one_div_le_of_one_div_sub_one_le": "∀ {n : Nat} {c : Real},   instLENat.le 3 n →     Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c → Real.instLE.le (instHDiv.hDiv 1 n.cast) c",
+      "PositionLimitsDestroyReentryGuaranteesProve.exists_isOptimal": "∀ {n : Nat} {c : Real} (C : Matrix (Fin n) (Fin n) Real) (D μ : Fin n → Real) (t : Real),   (Exists fun w => PositionLimitsDestroyReentryGuaranteesProve.Feasible c w) →     Exists fun w => PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w",
+      "PositionLimitsDestroyReentryGuaranteesProve.not_feasible_of_lt": "∀ {n : Nat} {c : Real},   instLTNat.lt 0 n →     Real.instLT.lt c (instHDiv.hDiv 1 n.cast) →       ∀ (w : Fin n → Real), Not (PositionLimitsDestroyReentryGuaranteesProve.Feasible c w)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Feasible.pos_of_lt": "∀ {n : Nat} {c : Real} {w : Fin n → Real},   instLENat.le 2 n →     Real.instLT.lt c (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) →       PositionLimitsDestroyReentryGuaranteesProve.Feasible c w → ∀ (i : Fin n), Real.instLT.lt 0 (w i)",
+      "PositionLimitsDestroyReentryGuaranteesProve.not_reEnters_of_lt": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c : Real} {D μ : Fin n → Real},   instLENat.le 2 n →     Real.instLT.lt c (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) →       ∀ (i : Fin n), Not (PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c D μ i)",
+      "PositionLimitsDestroyReentryGuaranteesProve.continuous_objective": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Real),   Continuous fun z =>     PositionLimitsDestroyReentryGuaranteesProve.objective C z.fst.snd.fst z.fst.snd.snd z.fst.fst z.snd",
+      "PositionLimitsDestroyReentryGuaranteesProve.grad_eq_sum": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Real) (D μ : Fin n → Real) (t : Real) (w : Fin n → Real) (j : Fin n),   Eq (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w j)     (instHSub.hSub (instHMul.hMul t (μ j))       (Finset.univ.sum fun l => instHMul.hMul (instHMul.hMul (instHMul.hMul (D j) (C j l)) (D l)) (w l)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.continuous_grad": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Real) (j : Fin n),   Continuous fun z => PositionLimitsDestroyReentryGuaranteesProve.grad C z.fst.snd.fst z.fst.snd.snd z.fst.fst z.snd j",
+      "PositionLimitsDestroyReentryGuaranteesProve.eventually_of_isOptimal": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c : Real},   C.PosDef →     ∀ {p₀ : PositionLimitsDestroyReentryGuaranteesProve.Param n},       (∀ (j : Fin n), Real.instLT.lt 0 (p₀.snd.fst j)) →         ∀ {w₀ : Fin n → Real},           PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p₀.snd.fst p₀.snd.snd p₀.fst w₀ →             ∀ {R : PositionLimitsDestroyReentryGuaranteesProve.Param n → (Fin n → Real) → Prop},               Filter.Eventually (fun z => R z.fst z.snd) (nhds { fst := p₀, snd := w₀ }) →                 Filter.Eventually                   (fun p =>                     ∀ (w : Fin n → Real),                       PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.snd.fst p.snd.snd p.fst w → R p w)                   (nhds p₀)",
+      "PositionLimitsDestroyReentryGuaranteesProve.continuousOn_optimal": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c : Real},   C.PosDef →     ∀ (W : PositionLimitsDestroyReentryGuaranteesProve.Param n → Fin n → Real),       (∀ (p : PositionLimitsDestroyReentryGuaranteesProve.Param n),           Real.instLT.lt 0 p.fst →             (∀ (j : Fin n), Real.instLT.lt 0 (p.snd.fst j)) →               PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.snd.fst p.snd.snd p.fst (W p)) →         ContinuousOn W           (Set.ofPred fun p => And (Real.instLT.lt 0 p.fst) (∀ (j : Fin n), Real.instLT.lt 0 (p.snd.fst j)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.scaledCov_mulVec_of_isDiag": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   C.IsDiag →     ∀ (D w : Fin n → Real) (j : Fin n),       Eq ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec w j)         (instHMul.hMul (instHMul.hMul (instHMul.hMul (D j) (C j j)) (D j)) (w j))",
+      "PositionLimitsDestroyReentryGuaranteesProve.isOptimal_iff_clip": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   C.PosDef →     C.IsDiag →       ∀ {c t : Real} {D μ w : Fin n → Real},         (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →           Real.instLT.lt 0 t →             PositionLimitsDestroyReentryGuaranteesProve.Feasible c w →               Iff (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w)                 (Exists fun θ =>                   ∀ (j : Fin n),                     Eq (w j)                       (Real.instMin.min                         (Real.instMax.max                           (instHDiv.hDiv (instHMul.hMul t (instHSub.hSub (μ j) θ))                             (instHMul.hMul (instHMul.hMul (D j) (C j j)) (D j)))                           0)                         c))",
+      "PositionLimitsDestroyReentryGuaranteesProve.not_reEnters_of_isDiag": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   C.PosDef →     C.IsDiag →       ∀ (c : Real) {D : Fin n → Real} (μ : Fin n → Real),         (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →           ∀ (i : Fin n), Not (PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c D μ i)",
+      "PositionLimitsDestroyReentryGuaranteesProve.posDef_negative_instance": "(EquivLike.toFunLike.coe Matrix.of     (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))       (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))         (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))           Matrix.vecEmpty)))).PosDef",
+      "PositionLimitsDestroyReentryGuaranteesProve.posDef_positive_instance": "(EquivLike.toFunLike.coe Matrix.of     (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons (1 / 2) (Matrix.vecCons 0 Matrix.vecEmpty)))       (Matrix.vecCons (Matrix.vecCons (1 / 2) (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))         (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty)))           Matrix.vecEmpty)))).PosDef",
+      "PositionLimitsDestroyReentryGuaranteesProve.isOptimal_three": "∀ {C : Matrix (Fin 3) (Fin 3) Real} {c t : Real} {D μ w : Fin 3 → Real},   C.PosDef →     (∀ (j : Fin 3), Real.instLT.lt 0 (D j)) →       Eq (instHAdd.hAdd (instHAdd.hAdd (w 0) (w 1)) (w 2)) 1 →         (∀ (j : Fin 3), And (Real.instLE.le 0 (w j)) (Real.instLE.le (w j) c)) →           ∀ (ν : Real),             (∀ (j : Fin 3),                 Or (And (Eq (w j) 0) (Real.instLE.le (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w j) ν))                   (Or (Eq (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w j) ν)                     (And (Eq (w j) c)                       (Real.instLE.le ν (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w j))))) →               PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_i": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {K : Type} [inst : Zero K] (c β : K),   Eq (r.vertex c β r.i) 0",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_k": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {K : Type} [inst : Zero K] (c β : K),   Eq (r.vertex c β r.k) c",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_b": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {K : Type} [inst : Zero K] (c β : K),   Eq (r.vertex c β r.b) β",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_F": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {K : Type} [inst : Zero K] (c β : K) {f : Fin n},   SetLike.instMembership.mem r.F f → Eq (r.vertex c β f) c",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_excluded": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {K : Type} [inst : Zero K] (c β : K) {e : Fin n},   r.Excluded e → Eq (r.vertex c β e) 0",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.cases": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) (j : Fin n),   Or (Eq j r.i) (Or (Eq j r.k) (Or (Eq j r.b) (Or (SetLike.instMembership.mem r.F j) (r.Excluded j))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.sum_eq": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {K : Type} [inst : AddCommMonoid K]   (f : Fin n → K),   (∀ (e : Fin n), r.Excluded e → Eq (f e) 0) →     Eq (Finset.univ.sum fun j => f j)       (instHAdd.hAdd (f r.i) (instHAdd.hAdd (f r.k) (instHAdd.hAdd (f r.b) (r.F.sum fun j => f j))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.sum_vertex": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) (c β : Real),   Eq (Finset.univ.sum fun j => r.vertex c β j) (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.feasible_vertex": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {c β : Real},   Real.instLT.lt 0 β →     Real.instLE.le β c →       Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →         PositionLimitsDestroyReentryGuaranteesProve.Feasible c (r.vertex c β)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.grad_one": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Real) (D μ w : Fin n → Real) (j : Fin n),   Eq (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ 1 w j)     (instHSub.hSub (μ j) ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec w j))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.isOptimal_vertex": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {c β : Real} {C : Matrix (Fin n) (Fin n) Real}   {D μ : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       Real.instLT.lt 0 β →         Real.instLE.le β c →           Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →             r.Frame ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β)) μ →               Real.instLE.le (μ r.i)                   ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β) r.i) →                 PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ 1 (r.vertex c β)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.claimA": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {c β : Real} {C : Matrix (Fin n) (Fin n) Real}   {D μ : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       Real.instLT.lt 0 β →         Real.instLE.le β c →           Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →             r.Frame ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β)) μ →               Eq (μ r.i) ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β) r.i) →                 Filter.Eventually                   (fun t =>                     ∀ (w : Fin n → Real),                       PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w →                         And (∀ (e : Fin n), r.Excluded e → Eq (w e) 0)                           (And (∀ (f : Fin n), SetLike.instMembership.mem r.F f → Eq (w f) c)                             (And (Real.instLT.lt 0 (w r.b)) (Real.instLT.lt 0 (w r.k)))))                   (nhds 1)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.eq_vertex_add": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {c β : Real},   Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →     ∀ {w : Fin n → Real},       Eq (Finset.univ.sum fun j => w j) 1 →         Eq (w r.i) 0 →           (∀ (e : Fin n), r.Excluded e → Eq (w e) 0) →             (∀ (f : Fin n), SetLike.instMembership.mem r.F f → Eq (w f) c) →               Eq w                 (instHAdd.hAdd (r.vertex c β)                   (instHSMul.hSMul (instHSub.hSub (w r.b) β) (instHSub.hSub (Pi.single r.b 1) (Pi.single r.k 1))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.grad_shift": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {c β : Real} (C : Matrix (Fin n) (Fin n) Real)   (D μ : Fin n → Real) (t y : Real) {j : Fin n},   Eq (μ j) ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β) j) →     Eq       (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t         (instHAdd.hAdd (r.vertex c β) (instHSMul.hSMul y (instHSub.hSub (Pi.single r.b 1) (Pi.single r.k 1)))) j)       (instHSub.hSub (instHMul.hMul (instHSub.hSub t 1) (μ j))         (instHMul.hMul y           (instHSub.hSub (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D j r.b)             (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D j r.k))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.shift_of_zero": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {c β : Real} {C : Matrix (Fin n) (Fin n) Real}   {D μ : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       Real.instLT.lt 0 β →         Real.instLE.le β c →           Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →             r.Frame ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β)) μ →               Eq (μ r.i) ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β) r.i) →                 Filter.Eventually                   (fun t =>                     ∀ (w : Fin n → Real),                       PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w →                         Eq (w r.i) 0 →                           Exists fun y =>                             And (Real.instLE.le 0 y)                               (And (Real.instLE.le y (instHSub.hSub c β))                                 (And                                   (Eq w                                     (instHAdd.hAdd (r.vertex c β)                                       (instHSMul.hSMul y (instHSub.hSub (Pi.single r.b 1) (Pi.single r.k 1)))))                                   (And                                     (Real.instLE.le (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r.i)                                       (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r.b))                                     (And                                       (Real.instLE.le (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r.i)                                         (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r.k))                                       (And                                         (Real.instLT.lt 0 y →                                           Real.instLE.le                                             (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r.k)                                             (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r.b))                                         (Real.instLT.lt y (instHSub.hSub c β) →                                           Real.instLE.le                                             (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r.b)                                             (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w r.k))))))))                   (nhds 1)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.criterion_one": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {c β : Real} {C : Matrix (Fin n) (Fin n) Real}   {D μ : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       Real.instLT.lt 0 β →         Eq β c →           Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →             r.Frame ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β)) μ →               Eq (μ r.i) ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β) r.i) →                 Real.instLT.lt (instHMul.hMul (instHSub.hSub (μ r.i) (μ r.b)) (instHSub.hSub (μ r.i) (μ r.k))) 0 →                   Filter.Eventually                     (fun t =>                       ∀ (w : Fin n → Real),                         PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w → Real.instLT.lt 0 (w r.i))                     (nhdsWithin 1 (Set.instCompl.compl (Set.instSingletonSet.singleton 1)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.criterion_two": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {c β : Real} {C : Matrix (Fin n) (Fin n) Real}   {D μ : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       Real.instLT.lt 0 β →         Real.instLT.lt β c →           Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →             r.Frame ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β)) μ →               Eq (μ r.i) ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β) r.i) →                 ∀ {A B G V : Real},                   Eq A (instHSub.hSub (μ r.i) (μ r.b)) →                     Eq B (instHSub.hSub (μ r.b) (μ r.k)) →                       Eq G                           (instHAdd.hAdd                             (instHSub.hSub                               (instHSub.hSub (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D r.i r.b)                                 (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D r.i r.k))                               (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D r.b r.b))                             (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D r.b r.k)) →                         Eq V                             (instHSub.hSub                               (instHAdd.hAdd (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D r.b r.b)                                 (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D r.k r.k))                               (instHMul.hMul 2 (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D r.b r.k))) →                           Or                               (And (Real.instLT.lt (instHMul.hMul G B) (instHMul.hMul A V))                                 (And (Real.instLT.lt A 0) (Real.instLT.lt 0 B)))                               (And (Real.instLT.lt 0 A)                                 (And (Real.instLT.lt (instHMul.hMul A V) (instHMul.hMul G B)) (Real.instLT.lt B 0))) →                             Filter.Eventually                               (fun t =>                                 ∀ (w : Fin n → Real),                                   PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w →                                     Real.instLT.lt 0 (w r.i))                               (nhdsWithin 1 (Set.instCompl.compl (Set.instSingletonSet.singleton 1)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.corr_self": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   C.PosDef → ∀ (i : Fin n), Eq (PositionLimitsDestroyReentryGuaranteesProve.corr C i i) 1",
+      "PositionLimitsDestroyReentryGuaranteesProve.corr_comm": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   C.PosDef →     ∀ (i j : Fin n),       Eq (PositionLimitsDestroyReentryGuaranteesProve.corr C i j)         (PositionLimitsDestroyReentryGuaranteesProve.corr C j i)",
+      "PositionLimitsDestroyReentryGuaranteesProve.abs_corr_lt_one": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   C.PosDef → ∀ {i j : Fin n}, Ne i j → Real.instLT.lt (abs (PositionLimitsDestroyReentryGuaranteesProve.corr C i j)) 1",
+      "PositionLimitsDestroyReentryGuaranteesProve.corr_eq_zero_iff": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   C.PosDef → ∀ (i j : Fin n), Iff (Eq (PositionLimitsDestroyReentryGuaranteesProve.corr C i j) 0) (Eq (C i j) 0)",
+      "PositionLimitsDestroyReentryGuaranteesProve.scaledCov_div_sqrt": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Real) (x : Fin n → Real) (a l : Fin n),   Eq (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (fun j => instHDiv.hDiv (x j) (C j j).sqrt) a l)     (instHMul.hMul (instHMul.hMul (x a) (x l)) (PositionLimitsDestroyReentryGuaranteesProve.corr C a l))",
+      "PositionLimitsDestroyReentryGuaranteesProve.exists_triple": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   instLENat.le 3 n →     C.PosDef →       Not C.IsDiag →         Exists fun i =>           Exists fun k =>             Exists fun b =>               And (Ne i k)                 (And (Ne i b)                   (And (Ne k b)                     (Or (Real.instLT.lt (PositionLimitsDestroyReentryGuaranteesProve.corr C b k) 0)                       (And (Real.instLT.lt 0 (PositionLimitsDestroyReentryGuaranteesProve.corr C i k))                         (And (Real.instLE.le 0 (PositionLimitsDestroyReentryGuaranteesProve.corr C i b))                           (And (Real.instLE.le 0 (PositionLimitsDestroyReentryGuaranteesProve.corr C b k))                             (Real.instLT.lt                               (instHMul.hMul (PositionLimitsDestroyReentryGuaranteesProve.corr C i b)                                 (PositionLimitsDestroyReentryGuaranteesProve.corr C b k))                               (PositionLimitsDestroyReentryGuaranteesProve.corr C i k))))))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.exists_filler": "∀ {n : Nat},   instLENat.le 3 n →     ∀ {c : Real},       Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →         Real.instLT.lt c 1 →           Exists fun m =>             And (instLENat.le m (instHSub.hSub n 3))               (And (Real.instLT.lt 0 (instHSub.hSub 1 (instHMul.hMul (instHAdd.hAdd m.cast 1) c)))                 (Real.instLE.le (instHSub.hSub 1 (instHMul.hMul (instHAdd.hAdd m.cast 1) c)) c))",
+      "PositionLimitsDestroyReentryGuaranteesProve.gap_identity": "∀ (c β ib ik bk bb kk : Real),   Eq     (instHSub.hSub       (instHMul.hMul (instHAdd.hAdd (instHMul.hMul c (instHSub.hSub ik bk)) (instHMul.hMul β (instHSub.hSub ib bb)))         (instHSub.hSub (instHAdd.hAdd bb kk) (instHMul.hMul 2 bk)))       (instHMul.hMul (instHAdd.hAdd (instHSub.hSub (instHSub.hSub ib ik) bb) bk)         (instHAdd.hAdd (instHMul.hMul c (instHSub.hSub bk kk)) (instHMul.hMul β (instHSub.hSub bb bk)))))     (instHMul.hMul (instHAdd.hAdd c β)       (instHSub.hSub         (instHAdd.hAdd (instHSub.hSub (instHMul.hMul bb ik) (instHMul.hMul ib bk))           (instHSub.hSub (instHMul.hMul ib kk) (instHMul.hMul ik bk)))         (instHSub.hSub (instHMul.hMul bb kk) (instHPow.hPow bk 2))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.S_eq_neg_det_mul": "∀ (ii ib ik bk bb kk : Real),   Ne       (EquivLike.toFunLike.coe Matrix.of           (Matrix.vecCons (Matrix.vecCons ii (Matrix.vecCons ik (Matrix.vecCons ib Matrix.vecEmpty)))             (Matrix.vecCons (Matrix.vecCons ik (Matrix.vecCons kk (Matrix.vecCons bk Matrix.vecEmpty)))               (Matrix.vecCons (Matrix.vecCons ib (Matrix.vecCons bk (Matrix.vecCons bb Matrix.vecEmpty)))                 Matrix.vecEmpty)))).det       0 →     Eq       (instHSub.hSub         (instHAdd.hAdd (instHSub.hSub (instHMul.hMul bb ik) (instHMul.hMul ib bk))           (instHSub.hSub (instHMul.hMul ib kk) (instHMul.hMul ik bk)))         (instHSub.hSub (instHMul.hMul bb kk) (instHPow.hPow bk 2)))       (instHMul.hMul         (Real.instNeg.neg           (EquivLike.toFunLike.coe Matrix.of               (Matrix.vecCons (Matrix.vecCons ii (Matrix.vecCons ik (Matrix.vecCons ib Matrix.vecEmpty)))                 (Matrix.vecCons (Matrix.vecCons ik (Matrix.vecCons kk (Matrix.vecCons bk Matrix.vecEmpty)))                   (Matrix.vecCons (Matrix.vecCons ib (Matrix.vecCons bk (Matrix.vecCons bb Matrix.vecEmpty)))                     Matrix.vecEmpty)))).det)         ((Matrix.inv.inv               (EquivLike.toFunLike.coe Matrix.of                 (Matrix.vecCons (Matrix.vecCons ii (Matrix.vecCons ik (Matrix.vecCons ib Matrix.vecEmpty)))                   (Matrix.vecCons (Matrix.vecCons ik (Matrix.vecCons kk (Matrix.vecCons bk Matrix.vecEmpty)))                     (Matrix.vecCons (Matrix.vecCons ib (Matrix.vecCons bk (Matrix.vecCons bb Matrix.vecEmpty)))                       Matrix.vecEmpty))))).mulVec           (fun x => 1) 0))",
+      "PositionLimitsDestroyReentryGuaranteesProve.sign_consequence": "∀ {A B G V S s : Real},   Real.instLT.lt 0 s →     Eq (instHSub.hSub (instHMul.hMul A V) (instHMul.hMul G B)) (instHMul.hMul s S) →       Real.instLT.lt G 0 →         Real.instLT.lt 0 V →           Or (And (Real.instLT.lt A 0) (Real.instLT.lt 0 S)) (And (Real.instLT.lt 0 A) (Real.instLT.lt S 0)) →             Or               (And (Real.instLT.lt (instHMul.hMul G B) (instHMul.hMul A V))                 (And (Real.instLT.lt A 0) (Real.instLT.lt 0 B)))               (And (Real.instLT.lt 0 A)                 (And (Real.instLT.lt (instHMul.hMul A V) (instHMul.hMul G B)) (Real.instLT.lt B 0)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.exists_pos_of_eventually": "∀ {P : Real → Prop}, Filter.Eventually (fun ε => P ε) (nhds 0) → Exists fun ε => And (P ε) (Real.instLT.lt 0 ε)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.continuous_scaledCov": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Real) (a l : Fin n),   Continuous fun D => PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D a l",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.continuous_gap": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) (C : Matrix (Fin n) (Fin n) Real) (c β : Real)   (a l : Fin n), Continuous (r.gap C c β a l)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.continuous_crossTerm": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) (C : Matrix (Fin n) (Fin n) Real),   Continuous (r.crossTerm C)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.continuous_spread": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) (C : Matrix (Fin n) (Fin n) Real),   Continuous (r.spread C)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.isOpen_signOne": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) (C : Matrix (Fin n) (Fin n) Real) (c β : Real),   IsOpen (Set.ofPred fun D => r.SignOne C c β D)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.isOpen_signTwo": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) (C : Matrix (Fin n) (Fin n) Real) (c β : Real),   IsOpen (Set.ofPred fun D => r.SignTwo C c β D)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.base_nonneg": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) (C : Matrix (Fin n) (Fin n) Real)   {xi xk xb : Real},   Real.instLE.le 0 xi →     Real.instLE.le 0 xk → Real.instLE.le 0 xb → ∀ (j : Fin n), Real.instLE.le 0 (r.base C xi xk xb j)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.scaledCov_base": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {C : Matrix (Fin n) (Fin n) Real}   (xi xk xb : Real),   C.PosDef →     And       (Eq (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) r.i r.k)         (instHMul.hMul (instHMul.hMul xi xk) (PositionLimitsDestroyReentryGuaranteesProve.corr C r.i r.k)))       (And         (Eq (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) r.i r.b)           (instHMul.hMul (instHMul.hMul xi xb) (PositionLimitsDestroyReentryGuaranteesProve.corr C r.i r.b)))         (And           (Eq (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) r.b r.k)             (instHMul.hMul (instHMul.hMul xb xk) (PositionLimitsDestroyReentryGuaranteesProve.corr C r.b r.k)))           (And             (Eq (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) r.k r.b)               (instHMul.hMul (instHMul.hMul xb xk) (PositionLimitsDestroyReentryGuaranteesProve.corr C r.b r.k)))             (And               (Eq (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) r.b r.b)                 (instHPow.hPow xb 2))               (Eq (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) r.k r.k)                 (instHPow.hPow xk 2))))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.scaledCov_base_F": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {C : Matrix (Fin n) (Fin n) Real}   (xi xk xb : Real) {f : Fin n},   SetLike.instMembership.mem r.F f →     ∀ (a : Fin n), Eq (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) a f) 0",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.gap_base": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {C : Matrix (Fin n) (Fin n) Real}   (c β xi xk xb : Real) (a l : Fin n),   Eq (r.gap C c β a l (r.base C xi xk xb))     (instHAdd.hAdd       (instHMul.hMul c         (instHSub.hSub (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) a r.k)           (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) l r.k)))       (instHMul.hMul β         (instHSub.hSub (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) a r.b)           (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C (r.base C xi xk xb) l r.b))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_signOne": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {C : Matrix (Fin n) (Fin n) Real} {c : Real},   C.PosDef →     Real.instLT.lt 0 c → r.Pair C → Exists fun D => And (∀ (j : Fin n), Real.instLE.le 0 (D j)) (r.SignOne C c c D)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_signTwo": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {C : Matrix (Fin n) (Fin n) Real} {c β : Real},   C.PosDef →     Real.instLT.lt 0 β →       Real.instLT.lt 0 c → r.Pair C → Exists fun D => And (∀ (j : Fin n), Real.instLE.le 0 (D j)) (r.SignTwo C c β D)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_pos_mem": "∀ {n : Nat} {O : Set (Fin n → Real)},   IsOpen O →     ∀ {D : Fin n → Real},       Set.instMembership.mem O D →         (∀ (j : Fin n), Real.instLE.le 0 (D j)) →           Exists fun D' => And (Set.instMembership.mem O D') (∀ (j : Fin n), Real.instLT.lt 0 (D' j))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.gap_second_difference": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {C : Matrix (Fin n) (Fin n) Real} {c β : Real}   (D : Fin n → Real) (h : Real),   Eq     (instHSub.hSub       (instHAdd.hAdd (r.gap C c β r.i r.k (instHAdd.hAdd D (instHSMul.hSMul h (Pi.single r.k 1))))         (r.gap C c β r.i r.k (instHAdd.hAdd D (instHSMul.hSMul (Real.instNeg.neg h) (Pi.single r.k 1)))))       (instHMul.hMul 2 (r.gap C c β r.i r.k D)))     (Real.instNeg.neg (instHMul.hMul (instHMul.hMul (instHMul.hMul 2 c) (C r.k r.k)) (instHPow.hPow h 2)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_gap_ne": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {C : Matrix (Fin n) (Fin n) Real} {c β : Real},   C.PosDef →     Real.instLT.lt 0 c →       ∀ {O : Set (Fin n → Real)},         IsOpen O →           ∀ {D : Fin n → Real},             Set.instMembership.mem O D →               Exists fun D' => And (Set.instMembership.mem O D') (Ne (r.gap C c β r.i r.k D') 0)",
+      "PositionLimitsDestroyReentryGuaranteesProve.exists_open_scalings": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real},   instLENat.le 3 n →     C.PosDef →       Not C.IsDiag →         ∀ {c : Real},           Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →             Real.instLT.lt c 1 →               Exists fun r =>                 Exists fun β =>                   Exists fun O =>                     And (Eq β (instHSub.hSub 1 (instHMul.hMul (instHAdd.hAdd r.F.card.cast 1) c)))                       (And (Real.instLT.lt 0 β)                         (And (Real.instLE.le β c)                           (And (IsOpen O)                             (And O.Nonempty                               (∀ (D : Fin n → Real),                                 Set.instMembership.mem O D →                                   And (∀ (j : Fin n), Real.instLT.lt 0 (D j))                                     (And                                       (Or (And (Eq β c) (r.SignOne C c β D))                                         (And (Real.instLT.lt β c) (r.SignTwo C c β D)))                                       (And (Ne (r.gap C c β r.i r.b D) 0)                                         (And (Ne (r.gap C c β r.i r.k D) 0) (Ne (r.gap C c β r.b r.k D) 0)))))))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.eventually_pos": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c β : Real} {D μ : Fin n → Real}   (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n),   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       Real.instLT.lt 0 β →         Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →           r.Frame ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β)) μ →             Eq (μ r.i) ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β) r.i) →               Or (And (Eq β c) (r.SignOne C c β D)) (And (Real.instLT.lt β c) (r.SignTwo C c β D)) →                 Filter.Eventually                   (fun t =>                     ∀ (w : Fin n → Real),                       PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w → Real.instLT.lt 0 (w r.i))                   (nhdsWithin 1 (Set.instCompl.compl (Set.instSingletonSet.singleton 1)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_times": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c : Real} {D μ : Fin n → Real}   (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n),   instLENat.le 3 n →     C.PosDef →       Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →         (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →           Filter.Eventually               (fun t =>                 ∀ (w : Fin n → Real),                   PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w → Real.instLT.lt 0 (w r.i))               (nhdsWithin 1 (Set.instCompl.compl (Set.instSingletonSet.singleton 1))) →             Exists fun t₁ =>               Exists fun t₃ =>                 Exists fun w₁ =>                   Exists fun w₃ =>                     And (Real.instLT.lt 0 t₁)                       (And (Real.instLT.lt t₁ 1)                         (And (Real.instLT.lt 1 t₃)                           (And (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t₁ w₁)                             (And (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t₃ w₃)                               (And (Real.instLT.lt 0 (w₁ r.i)) (Real.instLT.lt 0 (w₃ r.i)))))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.reEnters": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c β : Real} {D μ : Fin n → Real}   (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n),   instLENat.le 3 n →     C.PosDef →       Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →         (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →           Real.instLT.lt 0 β →             Real.instLE.le β c →               Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →                 r.Frame ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β)) μ →                   Eq (μ r.i) ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β) r.i) →                     Or (And (Eq β c) (r.SignOne C c β D)) (And (Real.instLT.lt β c) (r.SignTwo C c β D)) →                       PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c D μ r.i",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_frame": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {K : Type} [inst : Field K]   [inst_1 : LinearOrder K] [IsStrictOrderedRing K] (m : Fin n → K),   Ne (m r.i) (m r.b) →     Ne (m r.i) (m r.k) →       Ne (m r.b) (m r.k) → Exists fun μ => And (Function.Injective μ) (And (r.Frame m μ) (Eq (μ r.i) (m r.i)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.exists_reEnters_real": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {c : Real},   instLENat.le 3 n →     C.PosDef →       Not C.IsDiag →         Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →           Real.instLT.lt c 1 →             Exists fun D =>               Exists fun μ =>                 And (∀ (j : Fin n), Real.instLT.lt 0 (D j))                   (And (Function.Injective μ)                     (Exists fun i => PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c D μ i))",
+      "PositionLimitsDestroyReentryGuaranteesProve.exists_reEnters_rat": "∀ {n : Nat},   instLENat.le 3 n →     ∀ {C : Matrix (Fin n) (Fin n) Rat},       (C.map fun x => x.cast).PosDef →         Not C.IsDiag →           ∀ {c : Rat},             Rat.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →               Rat.instLT.lt c 1 →                 Exists fun D =>                   Exists fun μ =>                     And (∀ (j : Fin n), Rat.instLT.lt 0 (D j))                       (And (Function.Injective μ)                         (Exists fun i =>                           PositionLimitsDestroyReentryGuaranteesProve.ReEnters (C.map fun x => x.cast) c.cast                             (fun j => (D j).cast) (fun j => (μ j).cast) i))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.eventually_zero": "∀ {n : Nat} (r : PositionLimitsDestroyReentryGuaranteesProve.Roles n) {C : Matrix (Fin n) (Fin n) Real} {c β : Real}   {D μ : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       Real.instLT.lt 0 β →         Real.instLE.le β c →           Eq (instHAdd.hAdd (instHAdd.hAdd c β) (instHMul.hMul r.F.card.cast c)) 1 →             r.Frame ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β)) μ →               Real.instLT.lt (μ r.i)                   ((PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec (r.vertex c β) r.i) →                 Filter.Eventually                   (fun p =>                     ∀ (w : Fin n → Real),                       PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.snd.fst p.snd.snd p.fst w →                         Eq (w r.i) 0)                   (nhds { fst := 1, snd := { fst := D, snd := μ } })",
+      "PositionLimitsDestroyReentryGuaranteesProve.le_of_mulVec_le": "∀ {n : Nat} {Q : Matrix (Fin n) (Fin n) Real},   Q.PosDef →     (∀ (j l : Fin n), Ne j l → Real.instLE.le (Q j l) 0) →       ∀ {x y a b : Fin n → Real},         (∀ (j : Fin n), Real.instLE.le 0 (y j)) →           (∀ (j : Fin n), Real.instLT.lt 0 (x j) → Eq (Q.mulVec x j) (a j)) →             (∀ (j : Fin n), Real.instLE.le (b j) (Q.mulVec y j)) →               (∀ (j : Fin n), Real.instLE.le (a j) (b j)) → ∀ (j : Fin n), Real.instLE.le (x j) (y j)",
+      "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal.exists_multiplier_one": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {D μ : Fin n → Real} {t : Real} {w : Fin n → Real},   C.PosDef →     PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C 1 D μ t w →       Exists fun ν =>         And           (∀ (j : Fin n), Real.instLT.lt 0 (w j) → Eq (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w j) ν)           (∀ (j : Fin n), Real.instLE.le (PositionLimitsDestroyReentryGuaranteesProve.grad C D μ t w j) ν)",
+      "PositionLimitsDestroyReentryGuaranteesProve.not_reEnters_one_of_nonpos": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {D μ : Fin n → Real},   C.PosDef →     (∀ (j l : Fin n), Ne j l → Real.instLE.le (C j l) 0) →       (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →         ∀ (i : Fin n), Not (PositionLimitsDestroyReentryGuaranteesProve.ReEnters C 1 D μ i)",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_instance_safe_one": "∀ {D μ : Fin 3 → Real},   (∀ (j : Fin 3), Real.instLT.lt 0 (D j)) →     ∀ (i : Fin 3),       Not         (PositionLimitsDestroyReentryGuaranteesProve.ReEnters           (EquivLike.toFunLike.coe Matrix.of             (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))               (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))                 (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))                   Matrix.vecEmpty))))           1 D μ i)",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_instance_unsafe": "∀ {c : Real},   Real.instLE.le (1 / 2) c →     Real.instLT.lt c 1 →       Exists fun D =>         Exists fun μ =>           And (∀ (j : Fin 3), Real.instLT.lt 0 (D j))             (And (Function.Injective μ)               (Exists fun i =>                 PositionLimitsDestroyReentryGuaranteesProve.ReEnters                   (EquivLike.toFunLike.coe Matrix.of                     (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))                       (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))                         (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))                           Matrix.vecEmpty))))                   c D μ i))",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_instance_by_hand": "have Q :=   PositionLimitsDestroyReentryGuaranteesProve.scaledCov     (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))         (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))           (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))             Matrix.vecEmpty))))     (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty))); have m := Q.mulVec (Matrix.vecCons 0 (Matrix.vecCons (3 / 4) (Matrix.vecCons (1 / 4) Matrix.vecEmpty))); have A := instHSub.hSub (m 0) (m 2); have B := instHSub.hSub (m 2) (m 1); have G := instHAdd.hAdd (instHSub.hSub (instHSub.hSub (Q 0 2) (Q 0 1)) (Q 2 2)) (Q 2 1); have V := instHSub.hSub (instHAdd.hAdd (Q 2 2) (Q 1 1)) (instHMul.hMul 2 (Q 2 1)); have S :=   instHSub.hSub     (instHAdd.hAdd (instHSub.hSub (instHMul.hMul (Q 2 2) (Q 0 1)) (instHMul.hMul (Q 0 2) (Q 2 1)))       (instHSub.hSub (instHMul.hMul (Q 0 2) (Q 1 1)) (instHMul.hMul (Q 0 1) (Q 2 1))))     (instHSub.hSub (instHMul.hMul (Q 2 2) (Q 1 1)) (instHPow.hPow (Q 2 1) 2)); And (Eq m (Matrix.vecCons 0 (Matrix.vecCons (5 / 8) (Matrix.vecCons (-1 / 8) Matrix.vecEmpty))))   (And (Eq (Matrix.vecCons 0 (Matrix.vecCons 5 (Matrix.vecCons (-1) Matrix.vecEmpty))) (instHSMul.hSMul 8 m))     (And (Eq G (-3 / 2))       (And (Eq V 3)         (And (Eq S (-3 / 4))           (And (Eq A (1 / 8))             (And (Eq B (-3 / 4))               (And (Eq (instHDiv.hDiv (instHMul.hMul G B) V) (3 / 8))                 (And (Real.instLT.lt 0 A)                   (And (Real.instLT.lt A (instHDiv.hDiv (instHMul.hMul G B) V)) (Real.instLT.lt B 0))))))))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.exists_open_uniform": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (C : Matrix (Fin n) (Fin n) Real),       C.PosDef →         Not C.IsDiag →           ∀ (c : Real),             Real.instLE.le (instHDiv.hDiv 1 (instHSub.hSub n.cast 1)) c →               Real.instLT.lt c 1 →                 Exists fun i =>                   Exists fun U =>                     Exists fun t₁ =>                       Exists fun a =>                         Exists fun b =>                           Exists fun t₃ =>                             And (IsOpen U)                               (And U.Nonempty                                 (And (Real.instLT.lt 0 t₁)                                   (And (Real.instLT.lt t₁ a)                                     (And (Real.instLT.lt a 1)                                       (And (Real.instLT.lt 1 b)                                         (And (Real.instLT.lt b t₃)                                           (∀ (p : Prod (Fin n → Real) (Fin n → Real)),                                             Set.instMembership.mem U p →                                               And (∀ (j : Fin n), Real.instLT.lt 0 (p.fst j))                                                 (And                                                   (Exists fun w =>                                                     And                                                       (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.fst                                                         p.snd t₁ w)                                                       (Real.instLT.lt 0 (w i)))                                                   (And                                                     (∀ (t : Real),                                                       Set.instMembership.mem (Set.Icc a b) t →                                                         Exists fun w =>                                                           And                                                             (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c                                                               p.fst p.snd t w)                                                             (Eq (w i) 0))                                                     (Exists fun w =>                                                       And                                                         (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.fst                                                           p.snd t₃ w)                                                         (Real.instLT.lt 0 (w i))))))))))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.minVariance_solution": "∀ {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] [Nonempty ι] {H : Matrix ι ι Real},   H.PosDef →     And (Real.instLT.lt 0 (Finset.univ.sum fun j => (Matrix.inv.inv H).mulVec (fun x => 1) j))       (Exists fun u =>         And           (Eq u             (instHSMul.hSMul (Real.instInv.inv (Finset.univ.sum fun j => (Matrix.inv.inv H).mulVec (fun x => 1) j))               ((Matrix.inv.inv H).mulVec fun x => 1)))           (And (Eq (Finset.univ.sum fun j => u j) 1)             (∀ (v : ι → Real),               Eq (Finset.univ.sum fun j => v j) 1 →                 Ne v u → Real.instLT.lt (dotProduct u (H.mulVec u)) (dotProduct v (H.mulVec v)))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.S_eq_neg_mul_minVariance": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Real} {D : Fin n → Real},   C.PosDef →     (∀ (j : Fin n), Real.instLT.lt 0 (D j)) →       ∀ {i k b : Fin n},         Ne i k →           Ne i b →             Ne k b →               have Q := PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D;               have S :=                 instHSub.hSub                   (instHAdd.hAdd (instHSub.hSub (instHMul.hMul (Q b b) (Q i k)) (instHMul.hMul (Q i b) (Q b k)))                     (instHSub.hSub (instHMul.hMul (Q i b) (Q k k)) (instHMul.hMul (Q i k) (Q b k))))                   (instHSub.hSub (instHMul.hMul (Q b b) (Q k k)) (instHPow.hPow (Q b k) 2));               Exists fun u =>                 And (Eq (Finset.univ.sum fun j => u j) 1)                   (And                     (∀ (v : Fin 3 → Real),                       Eq (Finset.univ.sum fun j => v j) 1 →                         Ne v u →                           Real.instLT.lt                             (dotProduct u                               ((Q.submatrix (Matrix.vecCons i (Matrix.vecCons k (Matrix.vecCons b Matrix.vecEmpty)))                                     (Matrix.vecCons i (Matrix.vecCons k (Matrix.vecCons b Matrix.vecEmpty)))).mulVec                                 u))                             (dotProduct v                               ((Q.submatrix (Matrix.vecCons i (Matrix.vecCons k (Matrix.vecCons b Matrix.vecEmpty)))                                     (Matrix.vecCons i (Matrix.vecCons k (Matrix.vecCons b Matrix.vecEmpty)))).mulVec                                 v)))                     (And (Exists fun a => And (Real.instLT.lt 0 a) (Eq S (Real.instNeg.neg (instHMul.hMul a (u 0)))))                       (And (Iff (Real.instLT.lt 0 S) (Real.instLT.lt (u 0) 0))                         (And (Iff (Real.instLT.lt S 0) (Real.instLT.lt 0 (u 0))) (Iff (Eq S 0) (Eq (u 0) 0))))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_holds": "Eq   (PositionLimitsDestroyReentryGuaranteesProve.scaledCov     (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 2 (Matrix.vecCons 1 Matrix.vecEmpty))         (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty)) Matrix.vecEmpty)))     (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)))   (EquivLike.toFunLike.coe Matrix.of     (Matrix.vecCons (Matrix.vecCons 2 (Matrix.vecCons 3 Matrix.vecEmpty))       (Matrix.vecCons (Matrix.vecCons 3 (Matrix.vecCons 18 Matrix.vecEmpty)) Matrix.vecEmpty)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_fails": "Ne   (PositionLimitsDestroyReentryGuaranteesProve.scaledCov     (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 2 (Matrix.vecCons 1 Matrix.vecEmpty))         (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty)) Matrix.vecEmpty)))     (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)))   (EquivLike.toFunLike.coe Matrix.of     (Matrix.vecCons (Matrix.vecCons 2 (Matrix.vecCons 1 Matrix.vecEmpty))       (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty)) Matrix.vecEmpty)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_holds": "PositionLimitsDestroyReentryGuaranteesProve.Feasible (3 / 4)   (Matrix.vecCons 0 (Matrix.vecCons (3 / 4) (Matrix.vecCons (1 / 4) Matrix.vecEmpty)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_limit": "Not   (PositionLimitsDestroyReentryGuaranteesProve.Feasible (3 / 4)     (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_budget": "Not   (PositionLimitsDestroyReentryGuaranteesProve.Feasible (3 / 4)     (Matrix.vecCons 0 (Matrix.vecCons (1 / 2) (Matrix.vecCons (1 / 4) Matrix.vecEmpty))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_short": "Not   (PositionLimitsDestroyReentryGuaranteesProve.Feasible (3 / 4)     (Matrix.vecCons (-1 / 4) (Matrix.vecCons (3 / 4) (Matrix.vecCons (1 / 2) Matrix.vecEmpty))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_holds": "Eq   (PositionLimitsDestroyReentryGuaranteesProve.objective     (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 2 (Matrix.vecCons 1 Matrix.vecEmpty))         (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty)) Matrix.vecEmpty)))     (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)) (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)) 2     (Matrix.vecCons (1 / 2) (Matrix.vecCons (1 / 2) Matrix.vecEmpty)))   (3 / 4)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_fails": "Ne   (PositionLimitsDestroyReentryGuaranteesProve.objective     (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 2 (Matrix.vecCons 1 Matrix.vecEmpty))         (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty)) Matrix.vecEmpty)))     (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)) (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)) 2     (Matrix.vecCons (1 / 2) (Matrix.vecCons (1 / 2) Matrix.vecEmpty)))   4",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_holds": "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal   (EquivLike.toFunLike.coe Matrix.of     (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))       (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))         (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))           Matrix.vecEmpty))))   (3 / 4) (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))   (Matrix.vecCons 0 (Matrix.vecCons 5 (Matrix.vecCons (-1) Matrix.vecEmpty))) (1 / 8)   (Matrix.vecCons 0 (Matrix.vecCons (3 / 4) (Matrix.vecCons (1 / 4) Matrix.vecEmpty)))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_fails": "Not   (PositionLimitsDestroyReentryGuaranteesProve.IsOptimal     (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))         (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))           (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))             Matrix.vecEmpty))))     (3 / 4) (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))     (Matrix.vecCons 0 (Matrix.vecCons 5 (Matrix.vecCons (-1) Matrix.vecEmpty))) (1 / 10)     (Matrix.vecCons 0 (Matrix.vecCons (3 / 4) (Matrix.vecCons (1 / 4) Matrix.vecEmpty))))",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_holds": "PositionLimitsDestroyReentryGuaranteesProve.ReEnters   (EquivLike.toFunLike.coe Matrix.of     (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))       (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty)))         (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)))           Matrix.vecEmpty))))   (3 / 4) (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))   (Matrix.vecCons 0 (Matrix.vecCons 5 (Matrix.vecCons (-1) Matrix.vecEmpty))) 0",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_fails": "∀ (i : Fin 3),   Not     (PositionLimitsDestroyReentryGuaranteesProve.ReEnters 1 (3 / 4)       (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))       (Matrix.vecCons 0 (Matrix.vecCons 5 (Matrix.vecCons (-1) Matrix.vecEmpty))) i)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.existsUnique_isOptimal_nonvacuous": "Exists fun n =>   Exists fun x =>     Exists fun C =>       Exists fun x =>         Exists fun c => Exists fun x => Exists fun D => Exists fun x => Exists fun x => Exists fun x => True",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_nonvacuous": "Exists fun n => Exists fun x => Exists fun C => Exists fun x => Exists fun c => Exists fun x => Exists fun x => True",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_real_nonvacuous": "Exists fun n => Exists fun x => Exists fun C => Exists fun x => Exists fun c => Exists fun x => Exists fun x => True",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.diagonal_support_antitone_nonvacuous": "Exists fun n =>   Exists fun C =>     Exists fun x =>       Exists fun x =>         Exists fun c =>           Exists fun D =>             Exists fun μ =>               Exists fun x =>                 Exists fun s =>                   Exists fun t =>                     Exists fun x => Exists fun x => Exists fun v => Exists fun w => Exists fun x => Exists fun x => True",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.nondiagonal_open_reentry_nonvacuous": "Exists fun n =>   Exists fun x => Exists fun C => Exists fun x => Exists fun x => Exists fun c => Exists fun x => Exists fun x => True"
+    },
+    "verify_axiom_queries_count": 117,
+    "trusted_definition_surface": [
+      "PositionLimitsDestroyReentryGuaranteesProve.Feasible (PositionLimitsDestroyReentryGuaranteesProve.Defs)",
+      "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal (PositionLimitsDestroyReentryGuaranteesProve.Defs)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Param (PositionLimitsDestroyReentryGuaranteesProve.Continuity)",
+      "PositionLimitsDestroyReentryGuaranteesProve.ReEnters (PositionLimitsDestroyReentryGuaranteesProve.Defs)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles (PositionLimitsDestroyReentryGuaranteesProve.Vertex)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.Excluded (PositionLimitsDestroyReentryGuaranteesProve.Vertex)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.F (PositionLimitsDestroyReentryGuaranteesProve.Vertex)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.Frame (PositionLimitsDestroyReentryGuaranteesProve.Vertex)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.Pair (PositionLimitsDestroyReentryGuaranteesProve.Scaling)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.SignOne (PositionLimitsDestroyReentryGuaranteesProve.Scaling)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.SignTwo (PositionLimitsDestroyReentryGuaranteesProve.Scaling)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.b (PositionLimitsDestroyReentryGuaranteesProve.Vertex)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.base (PositionLimitsDestroyReentryGuaranteesProve.Scaling)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.crossTerm (PositionLimitsDestroyReentryGuaranteesProve.Scaling)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.gap (PositionLimitsDestroyReentryGuaranteesProve.Scaling)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.i (PositionLimitsDestroyReentryGuaranteesProve.Vertex)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.k (PositionLimitsDestroyReentryGuaranteesProve.Vertex)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.spread (PositionLimitsDestroyReentryGuaranteesProve.Scaling)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.spread._proof_1 (PositionLimitsDestroyReentryGuaranteesProve.Scaling)",
+      "PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex (PositionLimitsDestroyReentryGuaranteesProve.Vertex)",
+      "PositionLimitsDestroyReentryGuaranteesProve.corr (PositionLimitsDestroyReentryGuaranteesProve.Scaling)",
+      "PositionLimitsDestroyReentryGuaranteesProve.grad (PositionLimitsDestroyReentryGuaranteesProve.Exchange)",
+      "PositionLimitsDestroyReentryGuaranteesProve.objective (PositionLimitsDestroyReentryGuaranteesProve.Defs)",
+      "PositionLimitsDestroyReentryGuaranteesProve.objective._proof_1 (PositionLimitsDestroyReentryGuaranteesProve.Defs)",
+      "PositionLimitsDestroyReentryGuaranteesProve.scaledCov (PositionLimitsDestroyReentryGuaranteesProve.Defs)"
+    ],
+    "custom_definition_count": 25,
+    "spec_comparator_checked": 13,
+    "spec_comparator_theorems_checked": 7,
+    "spec_comparator_definitions_checked": 6,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → ∀ (c : ℝ), 1 / (↑n - 1) ≤ c → ∀ (D μ : Fin n → ℝ), (∀ (j : Fin n), 0 < D j) → ∀ (t : ℝ), ∃! w : Fin n → ℝ, PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (x : ℚ) => ↑x).PosDef → ∀ (c : ℚ), 1 / (↑n - 1) ≤ c → c < 1 → ((∀ (D μ : Fin n → ℚ), (∀ (j : Fin n), 0 < D j) → Function.Injective μ → ∀ (i : Fin n), ¬PositionLimitsDestroyReentryGuaranteesProve.ReEnters (C.map fun (x : ℚ) => ↑x) (↑c) (fun (j : Fin n) => ↑(D j)) (fun (j : Fin n) => ↑(μ j)) i) ↔ C.IsDiag)",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → ∀ (c : ℝ), 1 / (↑n - 1) ≤ c → c < 1 → ((∀ (D μ : Fin n → ℝ), (∀ (j : Fin n), 0 < D j) → Function.Injective μ → ∀ (i : Fin n), ¬PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c D μ i) ↔ C.IsDiag)",
+      "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone": "∀ (n : ℕ) (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → C.IsDiag → ∀ (c : ℝ) (D μ : Fin n → ℝ), (∀ (j : Fin n), 0 < D j) → ∀ (s t : ℝ), 0 < s → s ≤ t → ∀ (v w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ s v → PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w → {i : Fin n | 0 < w i} ⊆ {i : Fin n | 0 < v i}",
+      "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → ¬C.IsDiag → ∀ (c : ℝ), 1 / (↑n - 1) ≤ c → c < 1 → ∃ (i : Fin n) (U : Set ((Fin n → ℝ) × (Fin n → ℝ))), IsOpen U ∧ U.Nonempty ∧ ∀ p ∈ U, (∀ (j : Fin n), 0 < p.1 j) ∧ PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c p.1 p.2 i ∧ ∃ (t₁ : ℝ) (a : ℝ) (b : ℝ) (t₃ : ℝ), 0 < t₁ ∧ t₁ < a ∧ a < b ∧ b < t₃ ∧ (∃ (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.1 p.2 t₁ w ∧ 0 < w i) ∧ (∀ t ∈ Set.Icc a b, ∃ (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.1 p.2 t w ∧ w i = 0) ∧ ∃ (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.1 p.2 t₃ w ∧ 0 < w i",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance": "!![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1].PosDef ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] (1 / 10) ![1 / 25, 17 / 25, 7 / 25] ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] (1 / 8) ![0, 3 / 4, 1 / 4] ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] (3 / 20) ![1 / 80, 3 / 4, 19 / 80] ∧ PositionLimitsDestroyReentryGuaranteesProve.ReEnters !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] 0",
+      "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance": "!![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1].PosDef ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1] (3 / 4) ![3, 1, 3] ![9 / 8, 3 / 4, 9 / 4] (9 / 10) ![1 / 160, 3 / 4, 39 / 160] ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1] (3 / 4) ![3, 1, 3] ![9 / 8, 3 / 4, 9 / 4] 1 ![0, 3 / 4, 1 / 4] ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1] (3 / 4) ![3, 1, 3] ![9 / 8, 3 / 4, 9 / 4] (11 / 10) ![1 / 155, 903 / 1240, 329 / 1240] ∧ PositionLimitsDestroyReentryGuaranteesProve.ReEnters !![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1] (3 / 4) ![3, 1, 3] ![9 / 8, 3 / 4, 9 / 4] 0"
+    },
+    "statement_sha256": {
+      "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal": "9001d0f35d1aad158fb2d594b663fafe5934b80f68aa46bb1433abecf91cbca8",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal": "fe9042c066b6fab22b23df2118ccbfb85e0d8e2b2817778ca15a476b311d9cac",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real": "9e1b63c3e7debe4ec4f8c5a8a3167f34811f6203399d52ffc5be3ba0ac0ec0fc",
+      "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone": "f5e93c41271e0a1d7ea68ce09e6df543c1845f11ee948ebaf8ecb535dd6c69c4",
+      "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry": "b551a45cc2408a2880019514496e7d10b92ca297f9bb027c57e9fac1747c9891",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance": "a611d3d4f95da9e73bebb30a44b7a3bc32c2a284d5f3311b199bf51550e2f9e5",
+      "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance": "7a7428d5414bce3d82c903919d21938de925a170d7643708b63e21ec65067e26"
+    },
+    "binders": {
+      "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal": 10,
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal": 7,
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real": 7,
+      "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone": 16,
+      "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry": 8,
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance": 0,
+      "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance": 0
+    },
+    "witness_coverage": {
+      "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal": "required",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal": "required",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real": "required",
+      "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone": "required",
+      "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry": "required",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance": "inapplicable",
+      "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance": "inapplicable"
+    },
+    "nonvacuity": {
+      "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (c : ℝ) (_ : 1 / (↑n - 1) ≤ c) (D : Fin n → ℝ) (μ : Fin n → ℝ) (_ : ∀ (j : Fin n), 0 < D j) (t : ℝ), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (x : ℚ) => ↑x).PosDef) (c : ℚ) (_ : 1 / (↑n - 1) ≤ c) (_ : c < 1), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (c : ℝ) (_ : 1 / (↑n - 1) ≤ c) (_ : c < 1), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone": "∃ (n : ℕ) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (_ : C.IsDiag) (c : ℝ) (D : Fin n → ℝ) (μ : Fin n → ℝ) (_ : ∀ (j : Fin n), 0 < D j) (s : ℝ) (t : ℝ) (_ : 0 < s) (_ : s ≤ t) (v : Fin n → ℝ) (w : Fin n → ℝ) (_ : PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ s v) (_ : PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (_ : ¬C.IsDiag) (c : ℝ) (_ : 1 / (↑n - 1) ≤ c) (_ : c < 1), True",
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance": "True",
+      "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance": "True"
+    },
+    "witnesses": {
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal": [
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_nonvacuous"
+      ],
+      "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real": [
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_real_nonvacuous"
+      ],
+      "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone": [
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.diagonal_support_antitone_nonvacuous"
+      ],
+      "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal": [
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.existsUnique_isOptimal_nonvacuous"
+      ],
+      "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance": [],
+      "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry": [
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.nondiagonal_open_reentry_nonvacuous"
+      ],
+      "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance": []
+    },
+    "surface": [
+      "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal",
+      "PositionLimitsDestroyReentryGuaranteesProve.objective",
+      "PositionLimitsDestroyReentryGuaranteesProve.scaledCov",
+      "PositionLimitsDestroyReentryGuaranteesProve.Feasible",
+      "PositionLimitsDestroyReentryGuaranteesProve.ReEnters"
+    ],
+    "domain_model_surface": [
+      "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal",
+      "PositionLimitsDestroyReentryGuaranteesProve.objective",
+      "PositionLimitsDestroyReentryGuaranteesProve.scaledCov",
+      "PositionLimitsDestroyReentryGuaranteesProve.Feasible",
+      "PositionLimitsDestroyReentryGuaranteesProve.ReEnters"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.objective",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.Feasible"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_limit",
+        "statement": "¬PositionLimitsDestroyReentryGuaranteesProve.Feasible (3 / 4) ![0, 1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.diagonal_support_antitone_nonvacuous",
+        "statement": "∃ (n : ℕ) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (_ : C.IsDiag) (c : ℝ) (D : Fin n → ℝ) (μ : Fin n → ℝ) (_ : ∀ (j : Fin n), 0 < D j) (s : ℝ) (t : ℝ) (_ : 0 < s) (_ : s ≤ t) (v : Fin n → ℝ) (w : Fin n → ℝ) (_ : PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ s v) (_ : PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_holds",
+        "statement": "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] (1 / 8) ![0, 3 / 4, 1 / 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_fails",
+        "statement": "¬PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] (1 / 10) ![0, 3 / 4, 1 / 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.scaledCov"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_holds",
+        "statement": "PositionLimitsDestroyReentryGuaranteesProve.scaledCov !![2, 1; 1, 2] ![1, 3] = !![2, 3; 3, 18]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (x : ℚ) => ↑x).PosDef) (c : ℚ) (_ : 1 / (↑n - 1) ≤ c) (_ : c < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.Feasible"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_budget",
+        "statement": "¬PositionLimitsDestroyReentryGuaranteesProve.Feasible (3 / 4) ![0, 1 / 2, 1 / 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.nondiagonal_open_reentry_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (_ : ¬C.IsDiag) (c : ℝ) (_ : 1 / (↑n - 1) ≤ c) (_ : c < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.ReEnters"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_holds",
+        "statement": "PositionLimitsDestroyReentryGuaranteesProve.ReEnters !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.existsUnique_isOptimal_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (c : ℝ) (_ : 1 / (↑n - 1) ≤ c) (D : Fin n → ℝ) (x : Fin n → ℝ) (_ : ∀ (j : Fin n), 0 < D j) (x : ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_real_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (C : Matrix (Fin n) (Fin n) ℝ) (_ : C.PosDef) (c : ℝ) (_ : 1 / (↑n - 1) ≤ c) (_ : c < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.objective"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_holds",
+        "statement": "PositionLimitsDestroyReentryGuaranteesProve.objective !![2, 1; 1, 2] ![1, 3] ![1, 3] 2 ![1 / 2, 1 / 2] = 3 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.Feasible"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_short",
+        "statement": "¬PositionLimitsDestroyReentryGuaranteesProve.Feasible (3 / 4) ![-1 / 4, 3 / 4, 1 / 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.ReEnters"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_fails",
+        "statement": "∀ (i : Fin 3), ¬PositionLimitsDestroyReentryGuaranteesProve.ReEnters 1 (3 / 4) ![1, 1, 1] ![0, 5, -1] i"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.Feasible"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_holds",
+        "statement": "PositionLimitsDestroyReentryGuaranteesProve.Feasible (3 / 4) ![0, 3 / 4, 1 / 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.objective"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_fails",
+        "statement": "PositionLimitsDestroyReentryGuaranteesProve.objective !![2, 1; 1, 2] ![1, 3] ![1, 3] 2 ![1 / 2, 1 / 2] ≠ 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PositionLimitsDestroyReentryGuaranteesProve.scaledCov"
+        ],
+        "name": "PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_fails",
+        "statement": "PositionLimitsDestroyReentryGuaranteesProve.scaledCov !![2, 1; 1, 2] ![1, 3] ≠ !![2, 1; 1, 2]"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_holds",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_holds",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_holds",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_holds",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_holds"
+      ],
+      "negative": [
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_budget",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_limit",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_short",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_fails",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_fails",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_fails",
+        "PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_fails"
+      ]
+    }
+  },
+  "target": "PositionLimitsDestroyReentryGuaranteesProve",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PositionLimitsDestroyReentryGuaranteesProve/Sanity.lean",
+  "source_files": 16,
+  "sources_sha256": "3e35c521dc5c1dc17fd3f9ff9ba15eaba5db1cac83b9f2f267deaec5a2cf9056",
+  "per_file_sha256": {
+    "PositionLimitsDestroyReentryGuaranteesProve.lean": "c625cad031ad9c8a500c328691d5293abc4accfd0844f85661082468a371239d",
+    "PositionLimitsDestroyReentryGuaranteesProve/Continuity.lean": "5752ed20ddcf7fa98c606e42add3169ce27248b82d6810085f7e98a27a0ca40b",
+    "PositionLimitsDestroyReentryGuaranteesProve/Defs.lean": "02e911d368eb199e48bee0a0cb8d69f8f25ef83867dddf527a7fd1422a8b1ec6",
+    "PositionLimitsDestroyReentryGuaranteesProve/Diagonal.lean": "1d968e6b0f52b1c5b8817aee46d2c26cf116676f8ef125e5621d1df3adbf282f",
+    "PositionLimitsDestroyReentryGuaranteesProve/Exchange.lean": "0b801d0047633955835d7765cc66750a3a51371061fb5367a1799183a17830c2",
+    "PositionLimitsDestroyReentryGuaranteesProve/Existence.lean": "4eefef8e48fba410837d6eb8dd3a21b5d95930e132c5b53cf9f2971d8466f6fc",
+    "PositionLimitsDestroyReentryGuaranteesProve/Instances.lean": "0fd8072a31d95286768202b47adce3b7a7a18a8d3a66342e8566b91959372285",
+    "PositionLimitsDestroyReentryGuaranteesProve/Main.lean": "e509b09acbddf2e1321fb5bc0c35ca5d6d76e8f4691bf896dbb7b14c0ff225b4",
+    "PositionLimitsDestroyReentryGuaranteesProve/MinVariance.lean": "78c6dd110bc13f023de88d9f7439bd98ae260c4c55cef873da1cca84e067fbfd",
+    "PositionLimitsDestroyReentryGuaranteesProve/OpenSet.lean": "b3e59f233cf0e87d376879b6b4de997996ea74feac51dc14e79575972d214cd1",
+    "PositionLimitsDestroyReentryGuaranteesProve/Reentry.lean": "cdd8aca1235c20d09b4600289c2aebfb01fb64223c02308faff6e2152c56eb72",
+    "PositionLimitsDestroyReentryGuaranteesProve/Remarks.lean": "4b36b01a50d9d137191808f8b498a14b54800bbe30d91d4f0ebbdde815d70edb",
+    "PositionLimitsDestroyReentryGuaranteesProve/Sanity.lean": "e9144b95134a13974d636014454845718cfa02eb11186766c9be7be724dc616b",
+    "PositionLimitsDestroyReentryGuaranteesProve/Scaling.lean": "f5510b89be400f38fa5606d0e835ca63d944144f7dacde76f74847cd7682036f",
+    "PositionLimitsDestroyReentryGuaranteesProve/Verify.lean": "3a63d0244ea41dd39f8517881575e4a6788b17b157dd9704520e294ba31b9e87",
+    "PositionLimitsDestroyReentryGuaranteesProve/Vertex.lean": "4d873fe0db803252e5e422e3499142fd9436e86fba8688b7485e80cdad69209c"
+  },
+  "inputs_sha256": {
+    "PositionLimitsDestroyReentryGuaranteesProve/Verify.lean": "3a63d0244ea41dd39f8517881575e4a6788b17b157dd9704520e294ba31b9e87",
+    "PositionLimitsDestroyReentryGuaranteesProve.lean": "c625cad031ad9c8a500c328691d5293abc4accfd0844f85661082468a371239d",
+    "PositionLimitsDestroyReentryGuaranteesProve/Continuity.lean": "5752ed20ddcf7fa98c606e42add3169ce27248b82d6810085f7e98a27a0ca40b",
+    "PositionLimitsDestroyReentryGuaranteesProve/Defs.lean": "02e911d368eb199e48bee0a0cb8d69f8f25ef83867dddf527a7fd1422a8b1ec6",
+    "PositionLimitsDestroyReentryGuaranteesProve/Diagonal.lean": "1d968e6b0f52b1c5b8817aee46d2c26cf116676f8ef125e5621d1df3adbf282f",
+    "PositionLimitsDestroyReentryGuaranteesProve/Exchange.lean": "0b801d0047633955835d7765cc66750a3a51371061fb5367a1799183a17830c2",
+    "PositionLimitsDestroyReentryGuaranteesProve/Existence.lean": "4eefef8e48fba410837d6eb8dd3a21b5d95930e132c5b53cf9f2971d8466f6fc",
+    "PositionLimitsDestroyReentryGuaranteesProve/Instances.lean": "0fd8072a31d95286768202b47adce3b7a7a18a8d3a66342e8566b91959372285",
+    "PositionLimitsDestroyReentryGuaranteesProve/Main.lean": "e509b09acbddf2e1321fb5bc0c35ca5d6d76e8f4691bf896dbb7b14c0ff225b4",
+    "PositionLimitsDestroyReentryGuaranteesProve/MinVariance.lean": "78c6dd110bc13f023de88d9f7439bd98ae260c4c55cef873da1cca84e067fbfd",
+    "PositionLimitsDestroyReentryGuaranteesProve/OpenSet.lean": "b3e59f233cf0e87d376879b6b4de997996ea74feac51dc14e79575972d214cd1",
+    "PositionLimitsDestroyReentryGuaranteesProve/Reentry.lean": "cdd8aca1235c20d09b4600289c2aebfb01fb64223c02308faff6e2152c56eb72",
+    "PositionLimitsDestroyReentryGuaranteesProve/Remarks.lean": "4b36b01a50d9d137191808f8b498a14b54800bbe30d91d4f0ebbdde815d70edb",
+    "PositionLimitsDestroyReentryGuaranteesProve/Sanity.lean": "e9144b95134a13974d636014454845718cfa02eb11186766c9be7be724dc616b",
+    "PositionLimitsDestroyReentryGuaranteesProve/Scaling.lean": "f5510b89be400f38fa5606d0e835ca63d944144f7dacde76f74847cd7682036f",
+    "PositionLimitsDestroyReentryGuaranteesProve/Vertex.lean": "4d873fe0db803252e5e422e3499142fd9436e86fba8688b7485e80cdad69209c",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6e3b4ceb57630c99acd111c7d631fbf17715dc7f824820f861d92cdcdbdeff0c"
+  },
+  "per_file_code_signatures": {
+    "PositionLimitsDestroyReentryGuaranteesProve.lean": {
+      "code_sha256": "4be4610c560c03b1111b57131153c4a5f6fc8501c90016c58d22698b1995bf16",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Continuity.lean": {
+      "code_sha256": "5b2ceea64857acb3e6ddd8c74da03e62cc780d2270c8aa5e82a2e4e554eeb87d",
+      "code_lines": 56,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Defs.lean": {
+      "code_sha256": "43ba53acd8680c0bff335496bf74871bd2912f3f2253c43e7ae8b98e85f7f4e0",
+      "code_lines": 22,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Diagonal.lean": {
+      "code_sha256": "646636eb7bbf5aeb86f18ef04ecdc3292a0a1689b1758e0e796806d091e14b72",
+      "code_lines": 115,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Exchange.lean": {
+      "code_sha256": "93fa0f2dff0fa002af3119bcae94d5c40d2f59fdaf2d1c93ea38a3d669dd5bb4",
+      "code_lines": 147,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Existence.lean": {
+      "code_sha256": "1c78b9ce169e559886594647c5604aa41967d7d98b9464a6e041c65f355741c8",
+      "code_lines": 89,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Instances.lean": {
+      "code_sha256": "3421e50a2b6428c14b3e82cee2c40ae610c2174e9f95193b520db03a4cbe10e2",
+      "code_lines": 126,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Main.lean": {
+      "code_sha256": "de3e53e8ab09f096cc384a1777005da08e61cdf05b05807847df9375c91b2a56",
+      "code_lines": 33,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/MinVariance.lean": {
+      "code_sha256": "0c4851b785cb2a69c3f470364cdeee2d431d372c27e133783757d39e96a0bd89",
+      "code_lines": 88,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/OpenSet.lean": {
+      "code_sha256": "b07c1bec39fe69c7953d488b127b662682d5a398636d899ffc1ef6c769941a1b",
+      "code_lines": 148,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Reentry.lean": {
+      "code_sha256": "3e51661ba9b3cb8f063035786d93d36bc3b8db149aa043ee10093de94918b318",
+      "code_lines": 169,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Remarks.lean": {
+      "code_sha256": "7a2d393bcef1cedc6bb59a94a0f111e5bf26f627cbf7b5067e43511de116d2ef",
+      "code_lines": 159,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Sanity.lean": {
+      "code_sha256": "488b465ea0411c51fdf5a47755bbc3cdbeb08b0e2f886cce99484ef9cb96b26f",
+      "code_lines": 109,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Scaling.lean": {
+      "code_sha256": "26ba0de3aa053056804a60fb3f016873afdddd0a6fe9993571fabe400da58167",
+      "code_lines": 416,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "mod_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          319,
+          false,
+          "mod_doc"
+        ],
+        [
+          319,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          342,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Verify.lean": {
+      "code_sha256": "a3448a637aa3327a1aa55829bf1833d0d3a5824bceb4c755791566aff29a45a1",
+      "code_lines": 119,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PositionLimitsDestroyReentryGuaranteesProve/Vertex.lean": {
+      "code_sha256": "edc6f74d4dedd3137dab1774ffec8ea31b674c980deb4189d9a19b5432390907",
+      "code_lines": 298,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6e3b4ceb57630c99acd111c7d631fbf17715dc7f824820f861d92cdcdbdeff0c",
+    "lakefile.toml": "4e31b8099c8901dd23608cd04849fb760f6a2a4ffe16fad0a2fe62a71a72e56a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_limit",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.diagonal_support_antitone_nonvacuous",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_holds",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_fails",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_holds",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_nonvacuous",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_budget",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.nondiagonal_open_reentry_nonvacuous",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_holds",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.existsUnique_isOptimal_nonvacuous",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_real_nonvacuous",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_holds",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_short",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_fails",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_holds",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_fails",
+      "PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_fails"
+    ],
+    "nonvacuous_witnesses": 5,
+    "positive_tests": 5,
+    "negative_tests": 7,
+    "errors": []
+  }
+}

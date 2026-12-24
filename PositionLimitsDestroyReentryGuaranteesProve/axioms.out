@@ -1,0 +1,305 @@
+'PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.scaledCov_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.scaledCov_isSymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.isSymm_of_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.scaledCov_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.objective_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.dotProduct_sub_nonpos_of_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Feasible.exists_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.exists_multiplier_of_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.isOptimal_of_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.isOptimal_of_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.IsOptimal.exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.isOptimal_iff_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.isOptimal_one_of_returns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.IsOptimal.unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.isCompact_feasible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.objective_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.feasible_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.one_div_le_of_one_div_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.exists_isOptimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.not_feasible_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Feasible.pos_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.not_reEnters_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.continuous_objective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.grad_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.continuous_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.eventually_of_isOptimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.continuousOn_optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.scaledCov_mulVec_of_isDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.isOptimal_iff_clip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.not_reEnters_of_isDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.posDef_negative_instance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.posDef_positive_instance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.isOptimal_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.vertex_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.sum_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.feasible_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.grad_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.isOptimal_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.claimA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.eq_vertex_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.grad_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.shift_of_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.criterion_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.criterion_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.corr_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.corr_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.abs_corr_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.corr_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.scaledCov_div_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.exists_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.exists_filler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.S_eq_neg_det_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.sign_consequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.exists_pos_of_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.continuous_scaledCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.continuous_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.continuous_crossTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.continuous_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.isOpen_signOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.isOpen_signTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.base_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.scaledCov_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.scaledCov_base_F' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.gap_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_signOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_signTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_pos_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.gap_second_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_gap_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.exists_open_scalings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.eventually_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.reEnters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.exists_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.exists_reEnters_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.exists_reEnters_rat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Roles.eventually_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.le_of_mulVec_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.IsOptimal.exists_multiplier_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.not_reEnters_one_of_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.negative_instance_safe_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.negative_instance_unsafe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.negative_instance_by_hand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.exists_open_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.minVariance_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.S_eq_neg_mul_minVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.scaledCov_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.feasible_fails_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.objective_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.isOptimal_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.reEnters_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.existsUnique_isOptimal_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.capped_safe_iff_diagonal_real_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.diagonal_support_antitone_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositionLimitsDestroyReentryGuaranteesProve.Sanity.nondiagonal_open_reentry_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

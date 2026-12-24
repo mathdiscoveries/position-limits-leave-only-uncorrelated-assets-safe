@@ -1,0 +1,155 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.Feasible",
+      "type": "{n : ℕ} → ℝ → (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (c : ℝ) (w : Fin n → ℝ) => ∑ j : Fin n, w j = 1 ∧ ∀ (j : Fin n), 0 ≤ w j ∧ w j ≤ c"
+    },
+    {
+      "kind": "def",
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.IsOptimal",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℝ → ℝ → (Fin n → ℝ) → (Fin n → ℝ) → ℝ → (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (C : Matrix (Fin n) (Fin n) ℝ) (c : ℝ) (D μ : Fin n → ℝ) (t : ℝ) (w : Fin n → ℝ) =>\n  PositionLimitsDestroyReentryGuaranteesProve.Feasible c w ∧\n    ∀ (v : Fin n → ℝ),\n      PositionLimitsDestroyReentryGuaranteesProve.Feasible c v →\n        PositionLimitsDestroyReentryGuaranteesProve.objective C D μ t v ≤\n          PositionLimitsDestroyReentryGuaranteesProve.objective C D μ t w"
+    },
+    {
+      "kind": "def",
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.ReEnters",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℝ → ℝ → (Fin n → ℝ) → (Fin n → ℝ) → Fin n → Prop",
+      "value": "fun {n : ℕ} (C : Matrix (Fin n) (Fin n) ℝ) (c : ℝ) (D μ : Fin n → ℝ) (i : Fin n) =>\n  ∃ (t₁ : ℝ) (t₂ : ℝ) (t₃ : ℝ) (w₁ : Fin n → ℝ) (w₂ : Fin n → ℝ) (w₃ : Fin n → ℝ),\n    0 < t₁ ∧\n      t₁ < t₂ ∧\n        t₂ < t₃ ∧\n          PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t₁ w₁ ∧\n            PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t₂ w₂ ∧\n              PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t₃ w₃ ∧ 0 < w₁ i ∧ w₂ i = 0 ∧ 0 < w₃ i"
+    },
+    {
+      "equations": [
+        {
+          "name": "PositionLimitsDestroyReentryGuaranteesProve.objective.eq_1",
+          "statement": "∀ {n : ℕ} (C : Matrix (Fin n) (Fin n) ℝ) (D μ : Fin n → ℝ) (t : ℝ) (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.objective C D μ t w = t * μ ⬝ᵥ w - 1 / 2 * w ⬝ᵥ (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec w"
+        }
+      ],
+      "kind": "def",
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.objective",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℝ → (Fin n → ℝ) → (Fin n → ℝ) → ℝ → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (C : Matrix (Fin n) (Fin n) ℝ) (D μ : Fin n → ℝ) (t : ℝ) (w : Fin n → ℝ) =>\n  t * μ ⬝ᵥ w - 1 / 2 * w ⬝ᵥ (PositionLimitsDestroyReentryGuaranteesProve.scaledCov C D).mulVec w"
+    },
+    {
+      "kind": "def",
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.scaledCov",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℝ → (Fin n → ℝ) → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n : ℕ} (C : Matrix (Fin n) (Fin n) ℝ) (D : Fin n → ℝ) => Matrix.diagonal D * C * Matrix.diagonal D"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.objective",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ",
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal",
+      "statement": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (x : ℚ) => ↑x).PosDef → ∀ (c : ℚ), 1 / (↑n - 1) ≤ c → c < 1 → ((∀ (D μ : Fin n → ℚ), (∀ (j : Fin n), 0 < D j) → Function.Injective μ → ∀ (i : Fin n), ¬PositionLimitsDestroyReentryGuaranteesProve.ReEnters (C.map fun (x : ℚ) => ↑x) (↑c) (fun (j : Fin n) => ↑(D j)) (fun (j : Fin n) => ↑(μ j)) i) ↔ C.IsDiag)",
+      "statement_sha256": "fe9042c066b6fab22b23df2118ccbfb85e0d8e2b2817778ca15a476b311d9cac",
+      "statement_typed": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (x : ℚ) => (↑x : ℝ)).PosDef → ∀ (c : ℚ), 1 / ((↑n : ℚ) - 1) ≤ c → c < 1 → ((∀ (D μ : Fin n → ℚ), (∀ (j : Fin n), 0 < D j) → Function.Injective μ → ∀ (i : Fin n), ¬PositionLimitsDestroyReentryGuaranteesProve.ReEnters (C.map fun (x : ℚ) => (↑x : ℝ)) (↑c : ℝ) (fun (j : Fin n) => (↑(D j) : ℝ)) (fun (j : Fin n) => (↑(μ j) : ℝ)) i) ↔ C.IsDiag)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.capped_safe_iff_diagonal_real",
+      "statement": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → ∀ (c : ℝ), 1 / (↑n - 1) ≤ c → c < 1 → ((∀ (D μ : Fin n → ℝ), (∀ (j : Fin n), 0 < D j) → Function.Injective μ → ∀ (i : Fin n), ¬PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c D μ i) ↔ C.IsDiag)",
+      "statement_sha256": "9e1b63c3e7debe4ec4f8c5a8a3167f34811f6203399d52ffc5be3ba0ac0ec0fc",
+      "statement_typed": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → ∀ (c : ℝ), 1 / ((↑n : ℝ) - 1) ≤ c → c < 1 → ((∀ (D μ : Fin n → ℝ), (∀ (j : Fin n), 0 < D j) → Function.Injective μ → ∀ (i : Fin n), ¬PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c D μ i) ↔ C.IsDiag)"
+    },
+    {
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.diagonal_support_antitone",
+      "statement": "∀ (n : ℕ) (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → C.IsDiag → ∀ (c : ℝ) (D μ : Fin n → ℝ), (∀ (j : Fin n), 0 < D j) → ∀ (s t : ℝ), 0 < s → s ≤ t → ∀ (v w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ s v → PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w → {i : Fin n | 0 < w i} ⊆ {i : Fin n | 0 < v i}",
+      "statement_sha256": "f5e93c41271e0a1d7ea68ce09e6df543c1845f11ee948ebaf8ecb535dd6c69c4"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.existsUnique_isOptimal",
+      "statement": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → ∀ (c : ℝ), 1 / (↑n - 1) ≤ c → ∀ (D μ : Fin n → ℝ), (∀ (j : Fin n), 0 < D j) → ∀ (t : ℝ), ∃! w : Fin n → ℝ, PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w",
+      "statement_sha256": "9001d0f35d1aad158fb2d594b663fafe5934b80f68aa46bb1433abecf91cbca8",
+      "statement_typed": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → ∀ (c : ℝ), 1 / ((↑n : ℝ) - 1) ≤ c → ∀ (D μ : Fin n → ℝ), (∀ (j : Fin n), 0 < D j) → ∀ (t : ℝ), ∃! w : Fin n → ℝ, PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c D μ t w"
+    },
+    {
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.negative_correlation_instance",
+      "statement": "!![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1].PosDef ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] (1 / 10) ![1 / 25, 17 / 25, 7 / 25] ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] (1 / 8) ![0, 3 / 4, 1 / 4] ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] (3 / 20) ![1 / 80, 3 / 4, 19 / 80] ∧ PositionLimitsDestroyReentryGuaranteesProve.ReEnters !![1, 0, 0; 0, 1, -1 / 2; 0, -1 / 2, 1] (3 / 4) ![1, 1, 1] ![0, 5, -1] 0",
+      "statement_sha256": "a611d3d4f95da9e73bebb30a44b7a3bc32c2a284d5f3311b199bf51550e2f9e5"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.nondiagonal_open_reentry",
+      "statement": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → ¬C.IsDiag → ∀ (c : ℝ), 1 / (↑n - 1) ≤ c → c < 1 → ∃ (i : Fin n) (U : Set ((Fin n → ℝ) × (Fin n → ℝ))), IsOpen U ∧ U.Nonempty ∧ ∀ p ∈ U, (∀ (j : Fin n), 0 < p.1 j) ∧ PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c p.1 p.2 i ∧ ∃ (t₁ : ℝ) (a : ℝ) (b : ℝ) (t₃ : ℝ), 0 < t₁ ∧ t₁ < a ∧ a < b ∧ b < t₃ ∧ (∃ (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.1 p.2 t₁ w ∧ 0 < w i) ∧ (∀ t ∈ Set.Icc a b, ∃ (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.1 p.2 t w ∧ w i = 0) ∧ ∃ (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.1 p.2 t₃ w ∧ 0 < w i",
+      "statement_sha256": "b551a45cc2408a2880019514496e7d10b92ca297f9bb027c57e9fac1747c9891",
+      "statement_typed": "∀ (n : ℕ), 3 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℝ), C.PosDef → ¬C.IsDiag → ∀ (c : ℝ), 1 / ((↑n : ℝ) - 1) ≤ c → c < 1 → ∃ (i : Fin n) (U : Set ((Fin n → ℝ) × (Fin n → ℝ))), IsOpen U ∧ U.Nonempty ∧ ∀ p ∈ U, (∀ (j : Fin n), 0 < p.1 j) ∧ PositionLimitsDestroyReentryGuaranteesProve.ReEnters C c p.1 p.2 i ∧ ∃ (t₁ : ℝ) (a : ℝ) (b : ℝ) (t₃ : ℝ), 0 < t₁ ∧ t₁ < a ∧ a < b ∧ b < t₃ ∧ (∃ (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.1 p.2 t₁ w ∧ 0 < w i) ∧ (∀ t ∈ Set.Icc a b, ∃ (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.1 p.2 t w ∧ w i = 0) ∧ ∃ (w : Fin n → ℝ), PositionLimitsDestroyReentryGuaranteesProve.IsOptimal C c p.1 p.2 t₃ w ∧ 0 < w i"
+    },
+    {
+      "name": "PositionLimitsDestroyReentryGuaranteesProve.positive_correlation_instance",
+      "statement": "!![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1].PosDef ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1] (3 / 4) ![3, 1, 3] ![9 / 8, 3 / 4, 9 / 4] (9 / 10) ![1 / 160, 3 / 4, 39 / 160] ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1] (3 / 4) ![3, 1, 3] ![9 / 8, 3 / 4, 9 / 4] 1 ![0, 3 / 4, 1 / 4] ∧ PositionLimitsDestroyReentryGuaranteesProve.IsOptimal !![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1] (3 / 4) ![3, 1, 3] ![9 / 8, 3 / 4, 9 / 4] (11 / 10) ![1 / 155, 903 / 1240, 329 / 1240] ∧ PositionLimitsDestroyReentryGuaranteesProve.ReEnters !![1, 1 / 2, 0; 1 / 2, 1, 0; 0, 0, 1] (3 / 4) ![3, 1, 3] ![9 / 8, 3 / 4, 9 / 4] 0",
+      "statement_sha256": "7a7428d5414bce3d82c903919d21938de925a170d7643708b63e21ec65067e26"
+    }
+  ]
+}
