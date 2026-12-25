@@ -18,12 +18,12 @@ sources:
 - title: Under any position limit 1/(n-1) <= c < 1, only diagonal covariances rule out portfolio re-entry
   authors:
   - Tyler B. Hughes
-  id: https://mathdiscoveries.org/results/position-limits-leave-only-uncorrelated-assets-safe
+  id: "https://doi.org/10.5281/zenodo.25627341"
   type: original-proof
-  location: https://mathdiscoveries.org/results/position-limits-leave-only-uncorrelated-assets-safe
+  location: "https://doi.org/10.5281/zenodo.25627341"
   relationship: other
   author_endorsement: participated
-  note: Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+  note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/position-limits-leave-only-uncorrelated-assets-safe."
 - title: Monotonicity in Quadratically Regularized Linear Programs
   authors:
   - Alberto González-Sanz
