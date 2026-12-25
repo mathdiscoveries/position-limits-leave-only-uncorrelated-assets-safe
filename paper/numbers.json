@@ -1,0 +1,255 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "case0point0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "case0point1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "case0point2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "case1point0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "case1point1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "case1point2",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "case0point0asset0": {
+      "auxiliary": false,
+      "key": "case0point0asset0",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "1/25",
+      "tex": "1/25",
+      "word": null
+    },
+    "case0point0asset1": {
+      "auxiliary": false,
+      "key": "case0point0asset1",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "17/25",
+      "tex": "17/25",
+      "word": null
+    },
+    "case0point0asset2": {
+      "auxiliary": false,
+      "key": "case0point0asset2",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "7/25",
+      "tex": "7/25",
+      "word": null
+    },
+    "case0point0time": {
+      "auxiliary": false,
+      "key": "case0point0time",
+      "note": "Risk tolerance",
+      "ratio": null,
+      "raw": "1/10",
+      "tex": "1/10",
+      "word": null
+    },
+    "case0point1asset0": {
+      "auxiliary": false,
+      "key": "case0point1asset0",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": null
+    },
+    "case0point1asset1": {
+      "auxiliary": false,
+      "key": "case0point1asset1",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "3/4",
+      "tex": "3/4",
+      "word": null
+    },
+    "case0point1asset2": {
+      "auxiliary": false,
+      "key": "case0point1asset2",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "1/4",
+      "tex": "1/4",
+      "word": null
+    },
+    "case0point1time": {
+      "auxiliary": false,
+      "key": "case0point1time",
+      "note": "Risk tolerance",
+      "ratio": null,
+      "raw": "1/8",
+      "tex": "1/8",
+      "word": null
+    },
+    "case0point2asset0": {
+      "auxiliary": false,
+      "key": "case0point2asset0",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "1/80",
+      "tex": "1/80",
+      "word": null
+    },
+    "case0point2asset1": {
+      "auxiliary": false,
+      "key": "case0point2asset1",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "3/4",
+      "tex": "3/4",
+      "word": null
+    },
+    "case0point2asset2": {
+      "auxiliary": false,
+      "key": "case0point2asset2",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "19/80",
+      "tex": "19/80",
+      "word": null
+    },
+    "case0point2time": {
+      "auxiliary": false,
+      "key": "case0point2time",
+      "note": "Risk tolerance",
+      "ratio": null,
+      "raw": "3/20",
+      "tex": "3/20",
+      "word": null
+    },
+    "case1point0asset0": {
+      "auxiliary": false,
+      "key": "case1point0asset0",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "1/160",
+      "tex": "1/160",
+      "word": null
+    },
+    "case1point0asset1": {
+      "auxiliary": false,
+      "key": "case1point0asset1",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "3/4",
+      "tex": "3/4",
+      "word": null
+    },
+    "case1point0asset2": {
+      "auxiliary": false,
+      "key": "case1point0asset2",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "39/160",
+      "tex": "39/160",
+      "word": null
+    },
+    "case1point0time": {
+      "auxiliary": false,
+      "key": "case1point0time",
+      "note": "Risk tolerance",
+      "ratio": null,
+      "raw": "9/10",
+      "tex": "9/10",
+      "word": null
+    },
+    "case1point1asset0": {
+      "auxiliary": false,
+      "key": "case1point1asset0",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": null
+    },
+    "case1point1asset1": {
+      "auxiliary": false,
+      "key": "case1point1asset1",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "3/4",
+      "tex": "3/4",
+      "word": null
+    },
+    "case1point1asset2": {
+      "auxiliary": false,
+      "key": "case1point1asset2",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "1/4",
+      "tex": "1/4",
+      "word": null
+    },
+    "case1point1time": {
+      "auxiliary": false,
+      "key": "case1point1time",
+      "note": "Risk tolerance",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": null
+    },
+    "case1point2asset0": {
+      "auxiliary": false,
+      "key": "case1point2asset0",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "1/155",
+      "tex": "1/155",
+      "word": null
+    },
+    "case1point2asset1": {
+      "auxiliary": false,
+      "key": "case1point2asset1",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "903/1240",
+      "tex": "903/1240",
+      "word": null
+    },
+    "case1point2asset2": {
+      "auxiliary": false,
+      "key": "case1point2asset2",
+      "note": "Optimal weight",
+      "ratio": null,
+      "raw": "329/1240",
+      "tex": "329/1240",
+      "word": null
+    },
+    "case1point2time": {
+      "auxiliary": false,
+      "key": "case1point2time",
+      "note": "Risk tolerance",
+      "ratio": null,
+      "raw": "11/10",
+      "tex": "11/10",
+      "word": null
+    }
+  }
+}
