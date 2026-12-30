@@ -5,9 +5,14 @@ vectors, and g(t) = t mu - Q w(t) for the gradient of the objective at the optim
 
 **Idea.** Let w0 be a point of the polytope, and choose a group of assets. Take mu = Q w0 on that group, and
 for the other assets take mu_j >= (Q w0)_j if w0_j > 0 and mu_j <= (Q w0)_j if w0_j < c (so mu_j = (Q w0)_j if
-0 < w0_j < c). By (X) below, w0 is then the optimizer at t = 1, and the multiplier of the budget and *all*
-multipliers of the group are zero. Without the conditions on the other assets this can fail. Section 2 makes such
-a choice. At such a totally degenerate point the path can touch w_i = 0 at the single time t = 1 and be positive on
+0 < w0_j < c). By (X) below, w0 is then the optimizer at t = 1, and the multiplier nu of the budget and *all*
+multipliers of the group can be chosen to be zero: g = mu - Q w0 is 0 on the group, and for the other assets
+g_j >= 0 if w0_j > 0 and g_j <= 0 if w0_j < c, so nu = 0 is admissible. Without the conditions on the other assets
+this can fail. Other choices of nu may be admissible too, for example if w0_j = c on the whole group. But if the
+group contains an asset with w0_j > 0 and an asset with w0_j < c, then g = 0 at both forces nu >= 0 >= nu for the
+optimality conditions g_j >= nu (w0_j > 0) and g_j <= nu (w0_j < c), so nu and all multipliers of the group must be
+zero. Section 2 makes such a choice, with w0_k = c and w0_i = 0 for two assets k, i of the group.
+At such a totally degenerate point the path can touch w_i = 0 at the single time t = 1 and be positive on
 both sides. A few explicit inequalities in Q are sufficient for that, and these can be met by choosing D as soon as
 C has a nonzero off-diagonal entry.
 
@@ -79,8 +84,8 @@ The coordinates sum to qc = 1 in Case I and to qc + beta = 1 in Case II, so w0 i
     mu_j = m_j for j in {i,k,b},   mu_f = m_f + gamma_f (f in F),   mu_e = m_e - gamma_e (e in E),
 
 with rational gamma > 0. By (X), w(1) = w0: here g(1) = mu - Qw0 is 0 on {i,k,b}, positive on F (where
-w0 = c) and negative on E (where w0 = 0). When D is rational so is mu, and once mu_i, mu_k, mu_b are pairwise
-distinct the gammas can be chosen so that all entries of mu are pairwise distinct.
+w0 = c) and negative on E (where w0 = 0). As C and c are rational, mu is rational when D is,
+and once mu_i, mu_k, mu_b are pairwise distinct the gammas can be chosen so that all entries of mu are pairwise distinct.
 
 **Claim A.** For all t close enough to 1: if w_i(t) = 0, then w_e(t) = 0 for e in E and w_f(t) = c for f in F.
 
@@ -220,8 +225,22 @@ subsequence), is < c; (X) gives g_i >= g_j, but g_j - g_i tends to eta or to gam
 contradiction. So for (D', mu') in a neighbourhood U of (D, mu^eta), w_i vanishes for all t in a fixed interval
 around 1 and is positive at t1 and t3. []
 
-**(c).** Rationality was used only to select rational points in nonempty open sets; Sections 1-6 apply to real
-C and c, and rational D, mu are in particular real. []
+**(c).** Now let C, c, D and mu be real. Section 0, Section 1 and the proofs of Claim A and of Criteria I and II
+do not use rationality, so the diagonal direction and (a) hold as they stand. In the construction for non-diagonal C
+rationality was used twice: to pick a rational D in a nonempty open set, and to conclude from rational C, c, D and
+gamma that mu is rational. The second conclusion can fail for irrational C or c, because mu_j = (Q w0)_j is
+prescribed for j in {i,k,b}: for the matrix C of instance 1, D = I and c = sqrt(1/2), condition (ii) holds and
+mu = (0, 3c/2 - 1/2, 1 - 3c/2). For real data neither use is needed. The choice of i, k, b, F, E and w0, the
+strict inequalities in Sections 3 and 4 and their limits hold for real C and c, so the hypothesis of Criterion I or
+of Criterion II holds for all D in a nonempty open set of real positive diagonal matrices. In Case I this makes mu_i,
+mu_k, mu_b pairwise distinct. In Case II it gives mu_i != mu_b and mu_b != mu_k, and mu_i - mu_k is a nonzero
+polynomial in D_1,...,D_n, now with real coefficients, so some real D in the open set also has mu_i != mu_k. Fix
+such a D, put mu = Q w0 on {i,k,b} and mu_f = m_f + gamma_f, mu_e = m_e - gamma_e on F and E, with real gamma > 0
+chosen one after the other so that all entries of mu are pairwise distinct; each choice has to avoid only finitely
+many values. Then w(1) = w0 by (X), and Claim A with Criterion I or II gives w_i(1) = 0 and w_i(t) > 0 for all
+t != 1 near 1. So asset i re-enters for a real D > 0 and a real mu with pairwise distinct entries, which proves the
+theorem for real data. The proof of (b) starts from this pair (D, mu) and uses only (X), (Y) and strict
+inequalities, so it applies unchanged. []
 
 ## 7. Remarks
 
