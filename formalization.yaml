@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Under any position limit 1/(n-1) <= c < 1, only diagonal covariances rule out portfolio re-entry"
+  name: "Position limits leave only uncorrelated assets safe"
   description: "For risk tolerance t > 0 let w(t) maximize t mu^T w - (1/2) w^T D C D w over all w with entries in [0, c] and sum 1. An asset re-enters if its weight is positive, then zero, then positive again as t increases. Let n >= 3, let C be a symmetric positive definite n x n matrix, and let 1/(n-1) <= c < 1. This package proves that no asset re-enters for any positive diagonal D and any mu with pairwise distinct entries if and only if C is diagonal, for rational and for real data. If C is not diagonal, some asset re-enters for every (D, mu) in a nonempty open set, with zero weight on a whole interval of t. If C is diagonal and D is positive, the set of assets held never grows with t > 0, for every real mu. Lean proves 7 of 7 compared statements, which cover the written theorem in full. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/position-limits-leave-only-uncorrelated-assets-safe"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["91G10", "90C20", "90C31"]
 
 sources:
-- title: Under any position limit 1/(n-1) <= c < 1, only diagonal covariances rule out portfolio re-entry
+- title: "Position limits leave only uncorrelated assets safe"
   authors:
   - Tyler B. Hughes
   id: "https://doi.org/10.5281/zenodo.25627341"

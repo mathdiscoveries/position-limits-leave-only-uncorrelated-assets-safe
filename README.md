@@ -1,4 +1,4 @@
-# Under any position limit 1/(n-1) <= c < 1, only diagonal covariances rule out portfolio re-entry (Lean 4)
+# Position limits leave only uncorrelated assets safe (Lean 4)
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
